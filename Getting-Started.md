@@ -10,6 +10,19 @@ MORE DETAILS TBA
 
 # Troubleshooting
 
+## Activate Logging
+
+### RetroPie
+
+The `libretro_log_level` setting in `retroarch.conf` needs to be changed to to retroarch.conf to activate the logging system for testing and troubleshooting. Set the log level to `0` for "Debug" logs.
+
+`libretro_log_level = 0`
+
+### RetroArch GUI and `retroarch.cfg`
+
+You can use the RetroArch GUI or `retroarch.cfg` to set the log to verbose mode:
+log_verbosity = true
+
 ## Disable Rewind
 
 # Development
