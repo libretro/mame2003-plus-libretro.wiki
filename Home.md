@@ -6,7 +6,7 @@
 
 Please be aware the mame2003-plus mapping between MAME input system to the libretro input system is one of the most important aspects of this project. 
 
-MORE DETAILS TBA
+The `Modern` RetroPad core option sets mame2003-plus to the same input configration as Final Burn Alpha (FBA).
 
 # Troubleshooting
 
