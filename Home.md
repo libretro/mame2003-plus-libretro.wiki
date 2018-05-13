@@ -50,11 +50,13 @@ In mame2003-plus, the MAME menu can be accessed via "retropad" users by activati
 
 ### RetroPie
 
-The `libretro_log_level` setting in `retroarch.conf` needs to be changed to to retroarch.conf to activate the logging system for testing and troubleshooting. Set the log level to `0` for "Debug" logs.
+The `libretro_log_level` setting in `retroarch.conf` needs to be changed to to retroarch.conf to activate the logging system for testing and troubleshooting. Set the log level to `1` for `INFO` level logging.
 
-`libretro_log_level = 0`
+`libretro_log_level = 1`
 
 ## Disable Rewind
+
+Placeholder
 
 # Development
 
