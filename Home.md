@@ -36,9 +36,9 @@ The `SNES` layout strives to map arcade games to match their Super Nintendo / Su
 
 The `MAME Classic` input mode uses mainline MAME's default Xbox 360 controller layout. This layout is not a good match for 6-button fighters, but may suit other games.
 
-## Keyboard Input Modes
+## Keyboard Input
 
-### `mame_keyboard` sets the core to process keyboard input directly through the legacy "MAME" keyboard interface. Use this input mode only if your input device is seen as a keyboard, including some arcade control panel hardware.
+`mame_keyboard` sets the core to process keyboard input directly through the legacy "MAME" keyboard interface. Use this input mode only if your input device is seen as a keyboard, including some arcade control panel hardware.
 
 ## MAME Menu
 
