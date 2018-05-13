@@ -15,6 +15,11 @@ DAT files describe the exact ROM contents that the emultaor needs including file
 ## Step 2: Finding a source for ROMs
 TBD
 
+## Step 3: Building mame2003-plus romsets
+Refer to [Validating, Rebuilding, and Filtering ROM Collections](https://github.com/RetroPie/RetroPie-Setup/wiki/Validating,-Rebuilding,-and-Filtering-ROM-Collections) for details on how to configure ClrMamePro to use your sources as "rebuild" folders.
+
+We recommend the "Full Non-Merged" format, where each romset zip files includes all the files needed to run each game, including any ROMs from 'parent' ROM sets and BIOS sets. To configure ClrMamePro to validate or rebuild a Full Non-Merged collection, use "Non-Merged" mode and disable "Separate BIOS Sets" from the "Advanced" menu in both ClrMamePro's Rebuild and Scanner menus.
+
 # Input System
 
 ## RetroPad Input Modes
