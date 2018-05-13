@@ -1,3 +1,5 @@
+THIS IS AN INTERNAL DOCUMENT USED TO HELP DEVELOP AND STAGE NEW DOCS FOR THE README, LIBRETRO DOCS, and RETROPIE DOCS. IT MAY BE WRONG. IT MAY BE INCOMPLETE.
+
 # Building romsets for mame2003-plus
 
 **mame2003-plus is built on the same codebase as MAME 0.78, meaning that 95% or more of MAME 0.78 romsets from MAME 0.78 will work as-is in mame2003-plus, where they immediately benefit from its bugfixes and other improvements.** In order to play the new games and games which received ROM updates in mame2003-plus, you will need to find or build the correct romsets.
