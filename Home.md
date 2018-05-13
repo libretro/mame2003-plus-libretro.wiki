@@ -1,9 +1,21 @@
 # Building romsets for mame2003-plus
 
+#### A note about romset versions:
+mame2003-plus is built on the same codebase as MAME 0.78, meaning that 95% or more of MAME 0.78 romsets from MAME 0.78 will work as-is in mame2003-plus where they benefit from bugfixes and other improvements. In order to play the new games and games which received ROM updates in mame2003-plus, you will need to find or build the correct romsets.
 
+Each version of an arcade emulator must be used with ROMs that have the same exact version number. For example, MAME 0.37b5 romsets are required by the MAME 2000 emulator, but MAME 0.37b5 sets will not work correctly with the MAME 2003 or MAME 2010 emulator cores. Those cores require MAME 0.78 and MAME 0.139 ROM sets, respectively.
+
+> **What is a romset?**
+> Arcade games are packaged as zip files, most of which are composed of more than one individual 'ROM' files. That is why some resources refer to an individual arcade game as a ROM (like people use to describe a zipped game cartridge ROM) while other resources refer to an individual game as a ROM set, ROMset, or romset.
+
+## Step 1: Obtaining an XML DAT
+
+DAT files describe the exact ROM contents that the emultaor needs including filenames, file sizes, and checksums to verify contents are not incorrect or corrupt. mame2003-plus has the ability to generate an XML "DAT" file from the MAME Menu. When `mame_keyboard` input is enabled, you can enter the MAME menu by pressing the `Tab` key. With any input mode, you can also access the MAME menu by turning it on as a core option.
+
+## Step 2: Finding a source for ROMs
+TBD
 
 # Input System
-Please be aware the mapping between MAME input system to the libretro input system is one of the most important aspects of this project and is still subject to change as a result of testing and feedback.
 
 ## RetroPad Input Modes
 
@@ -23,6 +35,10 @@ The `MAME Classic` input mode uses mainline MAME's default Xbox 360 controller l
 
 ### `mame_keyboard` sets the core to process keyboard input directly through the legacy "MAME" keyboard interface. Use this input mode only if your input device is seen as a keyboard, including some arcade control panel hardware.
 
+## MAME Menu
+
+In mame2003-plus, the MAME menu can be accessed via "retropad" users by activating it in the core options. If your input mode is set to allow input to the `mame_keyboard` interface, you can also enter the menu by pressing the `Tab` key.
+
 # Troubleshooting
 
 ## Activate Logging
@@ -32,11 +48,6 @@ The `MAME Classic` input mode uses mainline MAME's default Xbox 360 controller l
 The `libretro_log_level` setting in `retroarch.conf` needs to be changed to to retroarch.conf to activate the logging system for testing and troubleshooting. Set the log level to `0` for "Debug" logs.
 
 `libretro_log_level = 0`
-
-### RetroArch GUI and `retroarch.cfg`
-
-You can use the RetroArch GUI or `retroarch.cfg` to set the log to verbose mode:
-log_verbosity = true
 
 ## Disable Rewind
 
