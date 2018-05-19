@@ -118,8 +118,7 @@ The first value listed for the core option represents the default. "Restart" ind
 * **EXPERIMENTAL: Skip ROM verification**: (Restart) `disabled|enabled`
 * **Sample Rate (KHz)**: `48000|8000|11025|22050|44100` - Change this manually only for specific reasons. The audio sample rate has far-reaching consequences.
 * **MK2/MK3 DCS Speedhack**: `enabled|disabled` - Speedhack for the Midway sound hardware used in Mortal Kombat 2, 3 and others. Improves performance in these games.
-* **Skip Disclaimer**: `enabled|disabled` - Skips the 'nag-screen'.
-* **Skip Warnings**: `disabled|enabled` - Skips the warning screen shown before games with known emulation errors
+* **Skip Warnings**: `disabled|enabled`
 
 
 # Troubleshooting
