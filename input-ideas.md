@@ -17,5 +17,5 @@ static struct retro_input_descriptor 10button_arcade pannel[] = {
 { 0, RETRO_DEVICE_JOYPAD, 0, RETRO_DEVICE_ID_JOYPAD_SELECT, "mame coin" },
 { 0, RETRO_DEVICE_JOYPAD, 0, RETRO_DEVICE_ID_JOYPAD_START, "mame start" },
 { 0 }
-}
+};
 ```
