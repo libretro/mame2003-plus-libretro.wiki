@@ -1,4 +1,4 @@
-Note: By learning how to submit functioning code as a PR, you can expedite the process of adding button names to your favorite game. This top half of this doc is written for users who cannot submit code themselves so that coders have the information necessary to assist. The bottom half has the process written from a coding perspective.
+_Note: This top half of this doc is written for users who cannot submit code themselves so that coders have the information necessary to assist. The bottom half is the process written from a coding perspective._
 
 # Users: Necessary Information
 
