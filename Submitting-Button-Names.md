@@ -24,12 +24,6 @@ BUTTON6: "Roundhouse Kick"
 
 Custom button names are added by creating a function in the driver such as in `cps1.c` where I added the sf2 custom labels:
 
-BUTTON1: "Jab Punch"
-BUTTON2: "Strong Punch"
-BUTTON3: "Fierce Punch"
-BUTTON4: "Short Kick"
-BUTTON5: "Forward Kick"
-BUTTON6: "Roundhouse Kick"
 ```
 const char *sf2_btn_label(int input)
 {
