@@ -13,7 +13,7 @@ Please submit your list of button names in a plain text list following the forma
 ### Naming standard
 The standard we use for determining the proper text to use for the name is to refer to current MAME. That is considered the canonical reference.
 
-For example the button names for Street Fighter 2 should be submitted as:
+For example the button names for Street Fighter 2 would be submitted as:
 ```
 BUTTON1: "Jab Punch"
 BUTTON2: "Strong Punch"
