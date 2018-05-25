@@ -5,7 +5,9 @@ _Note: This top half of this doc is written for users who cannot submit code the
 ## Games affected
 Often clones and even different games that share the same hardware platform and operating system share the same button names. Please do as best you can to submit a complete list of all games which share the button names you are submitting so that it can be applied comprehensively.
 
-**This information doesn't necessarily have to be in a literal list format if there is another more appropriate way of communicating.** For example "all Neo Geo games use these button names" or "all games listed in the CPS1 driver as being a clone of sf2 or a clone of sf2ce have these button names" could also be helpful ways to communicate the games affected.
+### This information doesn't necessarily have to be in a literal list format if there is another more appropriate way of communicating.
+
+For example: "all Neo Geo games use these button names" or "all games listed in the CPS1 driver as being a clone of sf2 or a clone of sf2ce have these button names" could also be helpful ways to communicate the games affected.
 
 ## List of button names
 Please submit your list of button names in a plain text list following the format below with one name to a line and the button number on the left.
