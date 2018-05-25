@@ -12,34 +12,41 @@ Please submit your list of button names in a plain text list following the forma
 
 For example the button names for Street Fighter 2 should be submitted as:
 ```
-BUTTON1: "Weak Kick"
-BUTTON2: "Medium Kick"
-BUTTON3: "Strong Punch"
-BUTTON4: "Weak Punch"
-BUTTON5: "Medium Punch"
-BUTTON6: "Strong Kick"
+BUTTON1: "Jab Punch"
+BUTTON2: "Strong Punch"
+BUTTON3: "Fierce Punch"
+BUTTON4: "Short Kick"
+BUTTON5: "Forward Kick"
+BUTTON6: "Roundhouse Kick"
 ```
 
 # Coders: Implementation
 
 Custom button names are added by creating a function in the driver such as in `cps1.c` where I added the sf2 custom labels:
+
+BUTTON1: "Jab Punch"
+BUTTON2: "Strong Punch"
+BUTTON3: "Fierce Punch"
+BUTTON4: "Short Kick"
+BUTTON5: "Forward Kick"
+BUTTON6: "Roundhouse Kick"
 ```
 const char *sf2_btn_label(int input)
 {
   switch(input)
   {
     case IPT_BUTTON1:
-      return BTN1 "Weak Kick";
+      return BTN1 "Jab Punch";
     case IPT_BUTTON2:
-      return BTN2 "Medium Kick";
+      return BTN2 "Strong Punch";
     case IPT_BUTTON3:
-      return BTN3 "Strong Punch";
+      return BTN3 "Fierce Punch";
     case IPT_BUTTON4:
-      return BTN4 "Weak Punch";
+      return BTN4 "Short Kick";
     case IPT_BUTTON5:
-      return BTN5 "Medium Punch";
+      return BTN5 "Forward Kick";
     case IPT_BUTTON6:
-      return BTN6 "Strong Kick";
+      return BTN6 "Roundhouse Kick";
   } 
   return generic_btn_label(input);
 }
