@@ -10,6 +10,8 @@ For example there are quite a few games in the CPS1 driver which use the same bu
 ## List of button names
 Please submit your list of button names in a plain text list following the format below with one name to a line and the button number on the left.
 
+The standard we use for determining the proper text to use for the name is to refer to current MAME. That is considered the canonical reference.
+
 For example the button names for Street Fighter 2 should be submitted as:
 ```
 BUTTON1: "Jab Punch"
