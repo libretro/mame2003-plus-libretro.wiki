@@ -62,7 +62,7 @@ const struct bin2cFILE rungunu_bootstrap = {
 
 Add `rungunu_bootstrap` to `bootstrap.c` and `bootstrap.h`.
 
-If `rungun.c` does not already include the three necessary headers, add:
+If `rungun.c` didn't already include the three necessary headers from a prior bootstrap project I would have needed to add:
 ```c
 #include "bootstrap.h"
 #include "fileio.h"
