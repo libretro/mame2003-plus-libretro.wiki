@@ -29,7 +29,7 @@ const unsigned char rungunu_nv_bytes[] = {
 const unsigned int rungunu_nv_length = 128;
 ```
 
-## Step 3: Create a `struct bin2cFILE`
+## Step 3: Create a bin2cFILE
 
 The next step is manual -- putting the data that bin2c generated into the format that the core uses:
 
