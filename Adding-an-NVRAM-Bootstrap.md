@@ -1,3 +1,6 @@
+## Example commit
+This doc will use the process of adding an nvram bootstrap for the game "Run and Gun (US ver. UAB)" with the driver name `rungunu`. The commit which this doc is based on can be seen here: https://github.com/libretro/mame2003-plus-libretro/commit/8b2e0b304f450f116cef8fb52cc77806d676efe8
+
 ## Step 1: Generate a working NVRAM file
 The exact process is game-specific.
 
@@ -70,12 +73,12 @@ If `rungun.c` does not already include the three necessary headers, add:
 
 ### Original:
 ```c
-GAMEX( 1993, rungun,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (World ver. EAA)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND )
+GAMEX( 1993, rungunu,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (US ver. UAB)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND )
 ```
 
 ### Bootstrapped:
 ```c
-GAMECX( 1993, rungun,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (World ver. EAA)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND, &generic_btn_label, &rungun_bootstrap )
+GAMECX( 1993, rungunu,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (US ver. UAB)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND, &generic_btn_label, &rungun_bootstrap )
 ```
 
 Note that the newer driver macros that support setting the bootstrap pointer also need a button labeling function pointer -- passing `&generic_btn_label` suffices.
