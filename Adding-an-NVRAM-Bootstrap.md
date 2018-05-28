@@ -1,4 +1,5 @@
 ## Step 1: Generate a working NVRAM file
+The exact process is game-specific.
 
 ## Step 2: compile and execute bin2c
 
