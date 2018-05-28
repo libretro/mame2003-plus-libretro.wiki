@@ -1,7 +1,7 @@
 ## Step 1: Generate a working NVRAM file
 The exact process is game-specific.
 
-## Step 2: compile and execute bin2c
+## Step 2: Compile and execute bin2c
 
 ```bash
 git clone http://github.com/libretro/mame2003-plus-libretro
@@ -37,7 +37,7 @@ struct bin2cFILE {
 };
 ```
 
-## Conclusion Resulting bootstrap structure
+## Conclusion: Resulting bootstrap structure
 
 ```c
 const struct bin2cFILE rungunu_bootstrap = {
