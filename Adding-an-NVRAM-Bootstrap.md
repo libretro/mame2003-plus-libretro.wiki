@@ -1,5 +1,5 @@
 ## Example commit
-This doc will use the process of adding an nvram bootstrap for the game "Run and Gun (US ver. UAB)" with the driver name `rungunu`. [The commit which this doc is based on can be inspected via github](https://github.com/libretro/mame2003-plus-libretro/commit/8b2e0b304f450f116cef8fb52cc77806d676efe8).
+This doc will use the process of adding an nvram bootstrap for the game "Run and Gun (US ver. UAB)" with the driver name `rungunu`.
 
 ## Step 1: Generate a working NVRAM file
 The exact process is game-specific.
