@@ -27,9 +27,10 @@ BUTTON6: "Roundhouse Kick"
 
 Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones.
 
-In this case, our current implementation was able to incorporate some of the **control.dat** metadata which populates the `st2_ctrl` struct:
+## Street Fighter 2 Example
+In this case, we were able to incorporate some of the **control.dat** metadata which populates the `st2_ctrl` struct:
 
-```
+```c
 const struct ControlInfo sf2_ctrl =
 {
   2, /* num_players */
@@ -65,12 +66,60 @@ const char *sf2_get_btn(int type)
 }
 ```
 
+### Driver Declaration
 Then you indicate the change for the appropriate romsets by adding a new letter to the macro name and adding a function pointer to the struct.
 
-### Before:
-`GAME(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)" )`
+#### Before:
+```c
+GAME(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)" )
+```
 
-### After:
-`GAMEC(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)", &sf2_ctrl, NULL )`
+#### After:
+```c
+GAMEC(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)", &sf2_ctrl, NULL )
+```
 
 ***Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros.***
+
+## Stone Ball Example
+
+In this case we do not currently have much control metadata, so the implementation is minimal:
+
+```c
+const struct ControlInfo stonebal_ctrl =
+{
+  0, /* num_players */
+  false, /* alternating_controls */
+  false, /* mirrored_controls */
+  false, /* has_tilt */
+  false, /* has_cocktail_dipswitch */
+  false, /* uses_service */
+  "", /* control__details */
+  &stonebal_get_btn
+};
+
+const char *stonebal_get_btn(int type)
+{
+  switch(type)
+  {
+    case IPT_BUTTON1: return "Shoot/Fight";
+    case IPT_BUTTON2: return "Push";
+    case IPT_BUTTON3: return "Pass/Tackle";
+  } /* end of switch */
+
+  return generic_btn_label(type);
+}
+```
+
+### Driver Declaration
+
+#### Before:
+```c
+GAME( 1994, stonebal, 0,        stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (4 Players)" )
+GAME( 1994, stoneba2, stonebal, stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (2 Players)" )
+```
+#### After:
+```c
+GAMEC( 1994, stonebal, 0,        stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (4 Players)", &stonebal_ctrl, NULL )
+GAMEC( 1994, stoneba2, stonebal, stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (2 Players)", &stonebal_ctrl, NULL )
+```
