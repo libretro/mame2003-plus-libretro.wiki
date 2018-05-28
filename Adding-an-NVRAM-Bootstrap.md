@@ -37,7 +37,7 @@ struct bin2cFILE {
 };
 ```
 
-## Conclusion: Resulting bootstrap structure
+### Resulting bootstrap structure
 
 ```c
 const struct bin2cFILE rungunu_bootstrap = {
@@ -54,3 +54,28 @@ const struct bin2cFILE rungunu_bootstrap = {
   } 
 };
 ```
+
+## Step 4: Setup the various source files
+
+Add `rungunu_bootstrap` to `bootstrap.c` and `bootstrap.h`.
+
+If `rungun.c` does not already include the three necessary headers, add:
+```c
+#include "bootstrap.h"
+#include "fileio.h"
+#include "inptport.h"
+```
+
+## Step 5: Declare the bootstrap in the driver
+
+### Original:
+```c
+GAMEX( 1993, rungun,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (World ver. EAA)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND )
+```
+
+### Bootstrapped:
+```c
+GAMECX( 1993, rungun,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (World ver. EAA)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND, &generic_btn_label, &rungun_bootstrap )
+```
+
+Note that the newer driver macros that support setting the bootstrap pointer also need a button labeling function pointer -- passing `&generic_btn_label` suffices.
