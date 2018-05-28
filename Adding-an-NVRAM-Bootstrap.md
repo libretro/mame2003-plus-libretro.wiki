@@ -78,7 +78,7 @@ GAMEX( 1993, rungunu,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (US 
 
 ### Bootstrapped:
 ```c
-GAMECX( 1993, rungunu,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (US ver. UAB)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND, &generic_btn_label, &rungun_bootstrap )
+GAMECX( 1993, rungunu,   0,      rng, rng, rng, ROT0, "Konami", "Run and Gun (US ver. UAB)", GAME_IMPERFECT_GRAPHICS | GAME_IMPERFECT_COLORS | GAME_IMPERFECT_SOUND, &generic_ctrl, &rungun_bootstrap )
 ```
 
-Note that the newer driver macros that support setting the bootstrap pointer also need a button labeling function pointer -- passing `&generic_btn_label` suffices.
+Note that the newer driver macros that support setting the bootstrap pointer also need a button labeling function pointer -- passing `&generic_ctrl` suffices.
