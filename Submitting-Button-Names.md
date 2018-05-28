@@ -25,34 +25,50 @@ BUTTON6: "Roundhouse Kick"
 
 # Coders: Implementation
 
-Custom button names are added by creating a function in the driver such as in `cps1.c` where I added the sf2 custom labels:
+Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones:
 
 ```
-const char *sf2_btn_label(int input)
+const struct ControlInfo sf2_ctrl =
 {
-  switch(input)
+  2, /* num_players */
+  false, /* alternating_controls */
+  true, /* mirrored_controls */
+  false, /* has_tilt */
+  false, /* has_cocktail_dipswitch */
+  false, /* uses_service */
+  "", /* control_details */
+  &sf2_get_btn
+};
+
+
+const char *sf2_get_btn(int type)
+{
+  switch(type)
   {
-    case IPT_BUTTON1:
-      return BTN1 "Jab Punch";
-    case IPT_BUTTON2:
-      return BTN2 "Strong Punch";
-    case IPT_BUTTON3:
-      return BTN3 "Fierce Punch";
-    case IPT_BUTTON4:
-      return BTN4 "Short Kick";
-    case IPT_BUTTON5:
-      return BTN5 "Forward Kick";
-    case IPT_BUTTON6:
-      return BTN6 "Roundhouse Kick";
-  } 
-  return generic_btn_label(input);
+/* P1NumButtons=6 */
+    case (IPT_OSD_DESCRIPTION): return "8-way Joystick+joy8way";
+    case IPT_BUTTON1: return BTN1 "Jab Punch";
+    case IPT_BUTTON2: return BTN2 "Strong Punch";
+    case IPT_BUTTON3: return BTN3 "Fierce Punch";
+    case IPT_BUTTON4: return BTN4 "Short Kick";
+    case IPT_BUTTON5: return BTN5 "Forward Kick";
+    case IPT_BUTTON6: return BTN6 "Roundhouse Kick";
+    case IPT_JOYSTICK_UP: return "Jump";
+    case IPT_JOYSTICK_DOWN: return "Crouch";
+    case IPT_JOYSTICK_LEFT: return "Left";
+    case IPT_JOYSTICK_RIGHT: return "Right";
+  } /* end of switch */
+
+  return generic_btn_label(type);
 }
 ```
 
-Then you indicate the change for the appropriate romsets by adding a new letter to the macro name and adding a function pointer to the button labeling function.
+Then you indicate the change for the appropriate romsets by adding a new letter to the macro name and adding a function pointer to the struct.
 
 ### Before:
 `GAME(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)" )`
 
 ### After:
-`GAMEC(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)", &sf2_btn_label )`
+`GAMEC(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)", &sf2_ctrl, NULL )`
+
+***Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros.***
