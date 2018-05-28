@@ -1,5 +1,12 @@
 _Note: This top half of this doc is written for users who cannot submit code themselves so that coders have the information necessary to assist. The bottom half is the process written from a coding perspective._
 
+## Background reference: controls.dat
+[As part of mame2003 we have an 'automated port' of the MAME 0.141 controls.dat project information](https://github.com/libretro/mame2003-plus-libretro/blob/master/src/controls.c). It address many, but not all games supported by mame2003-plus.
+
+Therefore in many cases adding new control labels can be as simple as adding the existing controls.dat metadata to a driver declaration. However as part of that process the controls.dat metadata needs to be checked in two ways before it can be added:
+1. From the user perspective: are the control names actually correct
+2. From the coder perspective: does the switch logic in the controls.dat naming function work as intended
+
 # Users: Necessary Information
 
 ## Games affected
