@@ -25,7 +25,9 @@ BUTTON6: "Roundhouse Kick"
 
 # Coders: Implementation
 
-Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones:
+Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones.
+
+In this case, our current implementation was able to incorporate some of the **control.dat** metadata which populates the `st2_ctrl` struct:
 
 ```
 const struct ControlInfo sf2_ctrl =
