@@ -13,5 +13,3 @@ On one hand, audio skew is part of a very useful system that allows the video em
 
 If the game you are playing is listed below, it is known to have issues with the default `audio_max_timing_skew` setting of `0.05`. For those games you can create a game-specific configuration that lowers the `audio_max_timing_skew` to `0.02` but be aware that you may have less polished video emulation unless your system's native refresh rate is similar to the native refresh rate of the original emulated game.
 
-=========================
-
