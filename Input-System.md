@@ -14,6 +14,12 @@ Some degree of per-game customization should ways be expected!
 
 ## MAME input considerations
 
+## Core overrides
+
+## Folder-specific overrides
+You can place all of your Neo Geo romsets in a "Neo Geo" subfolder and then apply a remap automatically to all contents of that folder.
+
+## Game-specific overrides
 
 ---------------
 Image Credits:
