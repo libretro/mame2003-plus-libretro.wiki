@@ -1,0 +1,20 @@
+## Purpose
+
+mame2003-plus emulates thousands of games, many of which have their own distinct input schemes. These games are emulated on more than a thousand variations of arcade hardware. The purpose of the mame2003-plus input system is to communicate input from the user's physical controls to input format expected by the emulated game.
+
+Because of the sheer variety of the emulated input systems, it is also within the purpose of the mame2003-plus input system to attempt to provide predictable and meaningful defaults for input across this wide range.
+
+
+
+#### Note: No system of default input mappings can address the full range of emulated games and supported controls.
+
+Some degree of per-game customization should ways be expected!
+
+
+
+
+
+
+---------------
+Credits:
+[Rob DiCaterino, "Yestercades, Somerville, NJ 5/3/15" (CC BY 2.0)](https://www.flickr.com/photos/goodrob13/16763096854)
