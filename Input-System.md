@@ -16,5 +16,5 @@ Some degree of per-game customization should ways be expected!
 
 
 ---------------
-Credits:
-[Rob DiCaterino, "Yestercades, Somerville, NJ 5/3/15" (CC BY 2.0)](https://www.flickr.com/photos/goodrob13/16763096854)
+Image Credits:
+* [Rob DiCaterino, "Yestercades, Somerville, NJ 5/3/15" (CC BY 2.0)](https://www.flickr.com/photos/goodrob13/16763096854)
