@@ -32,7 +32,7 @@ BUTTON6: "Roundhouse Kick"
 
 # Coders: Implementation
 
-Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones. ***Note that in the button labeler function we prefix the name of the control with a macro like `BTN1`, `BTN2`, etc. so that there is a reference to the original MAME button number still visible in the libretro frontend.***
+Custom button names are added by creating a `ControlInfo` struct and a button label function in the driver such for _Street Fighter 2_ and its clones. **Note that in the button labeler function we prefix the name of the control with a macro like `BTN1`, `BTN2`, etc. so that there is a reference to the original MAME button number still visible in the libretro frontend.**
 
 ## Street Fighter 2 Example
 In this case, we were able to incorporate some of the **control.dat** metadata which populates the `st2_ctrl` struct:
