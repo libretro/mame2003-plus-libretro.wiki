@@ -12,7 +12,13 @@ Some degree of per-game customization should ways be expected!
 
 ## libretro input considerations
 
+### Variety of supported controls
+
+### Netplay input mapping consistency
+
 ## MAME input considerations
+
+### `BUTTONX` internal numbering system
 
 ## RetroArch Input Functions
 
