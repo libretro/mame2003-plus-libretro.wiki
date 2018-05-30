@@ -4,7 +4,7 @@ mame2003-plus emulates thousands of games, many of which have their own distinct
 
 Because of the sheer variety of the emulated input systems, it is also within the purpose of the mame2003-plus input system to attempt to provide predictable and meaningful defaults for input across this wide range.
 
-** Note: No system of default input mappings can address the full range of emulated games and supported controls. Some degree of per-game customization should ways be expected!**
+**Note: No system of default input mappings can address the full range of emulated games and supported controls. Some degree of per-game customization should ways be expected!**
 
 ![16763096854_5e75692028_o](https://user-images.githubusercontent.com/19554678/40737252-d42a9022-6405-11e8-929f-408e9f62f37a.jpg)
 
