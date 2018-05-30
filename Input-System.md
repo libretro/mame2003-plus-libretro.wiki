@@ -14,6 +14,14 @@ Some degree of per-game customization should ways be expected!
 
 ## MAME input considerations
 
+## RetroArch Input Functions
+
+While RetroArch is not by any means the only libretro frontend which people use to enjoy mame2003-plus, it is the "reference" libretro frontend and is very widely used. The following features are described assuming that the user is working with RetroArch -- other frontends may or may not have similar functionality.
+
+## Initial RetroPad mapping
+
+## "Quick Menu" Controls Interface
+
 ## Core overrides
 
 ## Folder-specific overrides
