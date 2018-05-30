@@ -10,15 +10,16 @@ Some degree of per-game customization should ways be expected!
 
 ![16763096854_5e75692028_o](https://user-images.githubusercontent.com/19554678/40737252-d42a9022-6405-11e8-929f-408e9f62f37a.jpg)
 
-## libretro input considerations
+## libretro and RetroArch input considerations
 
-### Variety of supported controls
+### RetroPad Abstraction
 
-### Netplay input mapping consistency
+### Netplay Input Consistency
+Remapping needs to happen within the frontend for netplay consistency. Core options affecting input mapping (Dual Joysticks, Shared Dials) need to be set the same on both ends of a Netplay session
 
 ## MAME input considerations
 
-### `BUTTONX` internal numbering system
+### `BUTTONX` internal numbering convention
 
 ## RetroArch Input Functions
 
