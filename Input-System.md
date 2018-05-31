@@ -1,16 +1,33 @@
-## Purpose
+# Purpose
 
-mame2003-plus emulates thousands of games, many of which have their own distinct input schemes. These games are emulated on more than a thousand variations of arcade hardware. The purpose of the mame2003-plus input system is to communicate input from the user's physical controls to input format expected by the emulated game.
+mame2003-plus emulates thousands of games, many of which have distinct control layouts. These games are emulated on more than a thousand variations of arcade hardware. The purpose of the mame2003-plus input system is to communicate input from the user's physical controls to input format expected by the emulated game in a way that is most able to accommodate this variety of combinations. 
 
-Because of the sheer variety of the emulated input systems, it is also within the purpose of the mame2003-plus input system to attempt to provide predictable and meaningful defaults for input across this wide range.
-
-**Note: No system of default input mappings can address the full range of emulated games and supported controls. Some degree of per-game customization should ways be expected!**
+No system of default input mappings can address the full range of emulated games and supported controls. Some degree of per-game customization should ways be expected. However, to the extent possible it is also within the purpose of the mame2003-plus input system to attempt to provide predictable and meaningful defaults for input across this wide range.
 
 ![16763096854_5e75692028_o](https://user-images.githubusercontent.com/19554678/40737252-d42a9022-6405-11e8-929f-408e9f62f37a.jpg)
 
-## libretro and RetroArch input considerations
+# Connecting MAME input to libretro input 
 
-### RetroPad Abstraction
+## RetroPad Abstraction
+
+The RetroPad abstraction lies at the heart of the libretro input API. As defined by the libretro API docs:
+> The RetroPad is a joypad abstraction interface defined by the Libretro API. It is the primary input device for a libretro frontend. Unless a core absolutely requires the use of a keyboard with no possible fallback for gamepad-type controls, a Libretro core should always be implemented as such that it is directly controllable by the RetroPad.
+
+In terms of button layout and functionality, the RetroPad is based on a PlayStation/Super Nintendo joypad.
+
+![RetroPad mapping for an XBox 360 gamepad](https://wiki.libretro.com/images/6/68/Retropad_360pad.png)
+
+As implied by those docs, the Libretro keyboard input interface is intended for emulator cores that are emulating devices that used keyboards for input. **This is an important distinction, because libretro's input API is oriented towards accurately describing the system which is being emulated. The libretro frontend is intended to provide the flexibility needed for users to map between their input devices and the RetroPad abstraction.**
+
+The RetroPad is a powerful abstraction because it expresses basic spatial relationships between gamepad buttons and other controls. Therefore it is generally straightforward to "semantically" map the RetroPad to the controls of an emulated system, especially when the original emulated system used some variety of gamepad or joystick control originally.
+
+Many games that MAME emulates are simple enough that a standard default mapping is possible to map the arcade controls to a RetroPad. Most arcade games with 1, 2, and 3 buttons can be mapped to a RetroPad's face buttons in an automated way and function without any customization.
+
+## MAME's input abstration
+
+If someone were to write a new, multi-arcade emulator today that used the Libretro API natively, they would probably map each of the games inputs to the RetroPad abstraction as semantically as possible on a "driver-by-driver" basis.
+
+One of mame2003-plus's legacies from MAME is its own input abstraction which, like the RetroPad, attempts to provide some level of semantic meaning to the way the emulated games' inputs are mapped by default across the range of drivers. The MAME input system uses an indexed system where games that use only 1 button have a default mapping defined for `IPT_BUTTON1`, games with two buttons have a default mapping for `IPT_BUTTON2`, etc.
 
 ### Netplay Input Consistency
 Remapping needs to happen within the frontend for netplay consistency. Core options affecting input mapping (Dual Joysticks, Shared Dials) need to be set the same on both ends of a Netplay session
