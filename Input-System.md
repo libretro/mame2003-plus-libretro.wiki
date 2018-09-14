@@ -6,6 +6,26 @@ No system of default input mappings can address the full range of emulated games
 
 ![16763096854_5e75692028_o](https://user-images.githubusercontent.com/19554678/40737252-d42a9022-6405-11e8-929f-408e9f62f37a.jpg)
 
+# Input System
+
+## RetroPad Input Modes
+
+### Gamepad
+
+The `gamepad` layout sets mame2003-plus to the same input configration as Final Burn Alpha (FBA). This layout is the fight stick & pad layout popularized by Street Fighter IV and assumes an 8+ button controller.
+
+## 6-Button
+
+## 8-Button
+
+### Classic
+
+The `classic` input mode uses mainline MAME's default Xbox 360 controller layout. This layout is not a good match for 6-button fighters, but may suit other games.
+
+## Keyboard Input
+
+`mame_keyboard` sets the core to process keyboard input directly through the legacy "MAME" keyboard interface. Use this input mode only if your input device is seen as a keyboard, including some arcade control panel hardware.
+
 # Connecting MAME input to libretro input 
 
 ## RetroPad Abstraction
