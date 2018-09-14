@@ -1,1 +1,2 @@
-There are only subpages at the moment in this wiki!
+# What is mame2003-plus?
+mame2003-plus was originally built from the MAME 0.78 codebase
