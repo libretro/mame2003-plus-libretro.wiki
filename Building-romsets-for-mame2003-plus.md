@@ -10,10 +10,11 @@ mame2003-plus has the ability to generate an XML "DAT" file directly from the MA
 DAT files describe the exact ROM contents that the emultaor needs including filenames, file sizes, and checksums to verify contents are not incorrect or corrupt. mame2003-plus has the ability to generate an XML "DAT" file from the MAME Menu. When `mame_keyboard` input is enabled, you can enter the MAME menu by pressing the `Tab` key. With any input mode, you can also access the MAME menu by turning it on as a core option.
 
 ## Step 2: Finding a source for ROMs
-A complete MAME 0.78 romset collection and a complete MAME 0.139 romset collection together include nearly all ROMs needed to rebuild a complete collection of mame2003-plus romsets. That being said, there is also support for hack, homebrew, and public domain arcade rromsets from HBMAME as well as support for recent NeoGeo UniBIOS releases.
+A complete MAME 0.78 romset and CHD collection along with a complete MAME 0.139 romset collection together include nearly all ROMs needed to rebuild a complete collection of mame2003-plus romsets. That being said, there is also support for hack, homebrew, and public domain arcade rromsets from HBMAME as well as support for recent NeoGeo UniBIOS releases.
 
 In order to build a complete mame2003-plus collection, the ideal ingredients are:
 * The most recent MAME full romset collection
+* MAME 0.78 CHD collection
 * The most recent HBMAME full romset collection
 * The MAME "Rollback" romset collection
 * The NeoGeo UniBIOS 3.3, freely available at http://unibios.free.fr/
