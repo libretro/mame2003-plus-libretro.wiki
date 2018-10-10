@@ -107,7 +107,7 @@ The first value listed for the core option represents the default. "Restart" ind
 * **Specify BIOS region** (Restart): `default|asia|asia-aes|debug|europe|europe_a|japan|japan_a|japan_b|taiwan|us|us_a|uni-bios.10|uni-bios.11|uni-bios.13|uni-bios.20`
 * **Share 2 player dial controls across one X/Y device**: `disabled|enabled` - Some dial/spinner hardware are actually one device with one axis for each player. This supports that setup, by invisibly breaking down the normal mouse x/y into two separate inputs.
 * **Dual Joystick Mode (Players 1 & 2)**: `disabled|enabled` - Player 1 uses Joysticks 1 & 2, Player 2 uses Joysticks 3 & 4
-* **Right Stick to Buttons**: `enabled|disabled` - Invisibly remap the retropad's right analog stick to serve as buttons
+* **Right Stick to Buttons**: `enabled|disabled` - Invisibly remap the RetroPad's right analog stick to serve as buttons
 * **TATE Mode**: `disabled|enabled` - Enable if rotating display for vertically oriented games (Pac-Man, Galaga, etc). Requires `video_allow_rotate = "false"` cfg setting in RetroArch.
 * **EXPERIMENTAL: Vector resolution multiplier**: (Restart) `1|2|3|4|5|6`
 * **EXPERIMENTAL: Vector antialias**: `disabled|enabled`
@@ -147,46 +147,19 @@ The first value listed for the core option represents the default. "Restart" ind
 /libretro savefile dir/mame2003-plus/memcard/
 ```
 
+## MAME 2003-Plus Features
+
 ### MAME UI menu
 
 In MAME 2003-Plus, the MAME menu can be accessed users by enabling it in the core options. If your input mode is set to allow input to the `mame_keyboard` interface, you can also enter the menu by pressing the `Tab` key. Note: If you rebind MAME global inputs ('Input (general)'), it will update a file in  ``` /libretro savefile dir/mame2003-plus/cfg/ ```   **default.cfg**.
 
-## Controllers
-
-UPDATE
-The core supports one controller setting(s):
-
-* RetroPad
-
-| MAME 2003                            | [RetroPad](RetroPad)                         |
-|--------------------------------------|----------------------------------------------|
-| Button 1/Right Stick Down/UI Cancel  | ![](../image/retropad/retro_b.png)           |
-| Button 2/Right Stick Left            | ![](../image/retropad/retro_y.png)           |
-| Coin in                              | ![](../image/retropad/retro_select.png)      |
-| Start                                | ![](../image/retropad/retro_start.png)       |
-| Left Joystick                        | ![](../image/retropad/retro_dpad.png)        |
-| Button 4/Right Stick Right/UI Select | ![](../image/retropad/retro_a.png)           |
-| Button 3/Right Stick Up              | ![](../image/retropad/retro_x.png)           |
-| Button 5                             | ![](../image/retropad/retro_l1.png)          |
-| Button 6                             | ![](../image/retropad/retro_r1.png)          |
-| Button 7                             | ![](../image/retropad/retro_l2.png)          |
-| Button 8/TAB Menu                    | ![](../image/retropad/retro_r2.png)          |
-| Button 9                             | ![](../image/retropad/retro_l3.png)          |
-| Button 10                            | ![](../image/retropad/retro_r3.png)          |
-| Left Joystick                        | ![](../image/retropad/retro_left_stick.png)  |
-|                                      | ![](../image/retropad/retro_right_stick.png) |
-
-## MAME 2003 Features
-
 ### Service menu
 
-UPDATE WITH INFO ABOUT KEYBOARD ACCESS
-MAME 2003 can ability to access games' internal service menus to set permanent game options. This allows you to, for example, configure a game to be 'free play' (no need to insert coins). To access the MAME service, press the 'F2' key. After changing options in the service mode, the game's internal memory will be stored to an .nv file in: ``` /libretro savefile dir/mame2003/nvram/ ```
+MAME 2003 can ability to access games' internal service menus to set permanent game options. This allows you to, for example, configure a game to be 'free play' (no need to insert coins). As with MAME 2003, due to current limitations in the core, the service button by pressing `F2` with a keyboard. You must be in MAME 2003-Plus's `mame_keyboard` or `simultaneous` input mode when you press `F2`. After changing options in the service mode, the game's internal memory will be stored to an .nv file in: ``` /libretro savefile dir/mame2003-plus/nvram/ ```
 
 ### Dip-switches
 
-UPDATE WITH MAME MENU ACCESS INSTRUCTIONS
-Similarly to the [Service menu](#service-menu), many arcade games had hardware switches for arcade owners to modify certain parameters. These can be adjust by pressing the 'TAB' key to access the MAME menu, and select the '**Dip Switches**' option. Here you can turn them on/off.
+Similarly to the [Service menu](#service-menu), many arcade games had hardware switches for arcade owners to modify certain parameters. These can be adjust by accessing the MAME menu and selecting the '**Dip Switches**' option.
 
 ### High scores
 
@@ -224,12 +197,6 @@ mame2003-plus-mouse_device = "pointer"
 
 mame2003--plus-dialsharexy = "enabled"
 NOTE: This will disable Mouse support.
-
-## Dual stick games
-
-The right analog stick can now be used a second joystick. This is enabled by default and controlled via a setting in the retroarch-core-options.cfg file, found in:
-
-mame2003-plus-rstick_to_btns = "enabled"
 
 
 ## External Links
