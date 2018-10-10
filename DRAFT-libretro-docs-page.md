@@ -149,7 +149,7 @@ The first value listed for the core option represents the default. "Restart" ind
 
 ## MAME 2003-Plus Features
 
-### MAME Menu
+### MAME menu
 
 In MAME 2003-Plus, the MAME menu can be accessed users by enabling it in the core options. If your input mode is set to allow input to the `mame_keyboard` interface, you can also enter the menu by pressing the `Tab` key. Note: If you rebind MAME global inputs ('Input (general)'), it will update a file in  ``` /libretro savefile dir/mame2003-plus/cfg/ ```   **default.cfg**.
 
