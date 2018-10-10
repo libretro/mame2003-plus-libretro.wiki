@@ -201,5 +201,4 @@ NOTE: This will disable Mouse support.
 
 ## External Links
 
-* [Libretro Repository](https://github.com/libretro/mame2003-plus-libretro)
-* [Report Core Issues Here](https://github.com/libretro/mame2003-plus-libretro/issues)
+* [MAME 2003-Plus Github Repository](https://github.com/libretro/mame2003-plus-libretro)
