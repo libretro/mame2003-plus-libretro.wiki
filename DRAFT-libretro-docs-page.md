@@ -4,8 +4,6 @@
 
 MAME 2003-Plus (also referred to as MAME 2003+ and mame2003-plus) is a libretro arcade system emulator core with an emphasis on high performance and broad compatibility with mobile devices, single board computers, embedded systems, and similar platforms. In order to take advantage of the performance and lower hardware requirements of an earlier MAME architecture, MAME 2003-Plus began with the MAME 2003 codebase which is itself derived from xmame 0.78.
 
-This core is a popular choice for the Raspberry Pi family and other low-powered hardware because it supports most 2D-era arcade games and a broad set of features without requiring as much processor and memory resources as later MAME cores.
-
 Author(s): MAMEdev, MAME 2003-Plus team, et al (see [LICENSE.md](https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/LICENSE.md) and [CHANGELOG.md](https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/CHANGELOG.md))
 
 ## Contribute to this documentation
@@ -26,12 +24,12 @@ zip
 
 ## Building romsets for MAME 2003-Plus
 
-**MAME 2003-Plus was originally built from the MAME 0.78 codebase, meaning that 95% or more of MAME 0.78 romsets will work as-is in MAME 2003-Plus, where they immediately benefit from its bugfixes and other improvements.** In order to play the new games and games which received ROM updates in mame2003-plus, you will need to find or build the correct romsets.
+**MAME 2003-Plus was originally built from the MAME 0.78 codebase, meaning that 95% or more of MAME 0.78 romsets will work as-is in MAME 2003-Plus, where they immediately benefit from its bugfixes and other improvements.** In order to play the new games and games which received ROM updates in MAME 2003-Plus, you will need to find or build the correct romsets.
 
 > **What is a romset?**
 > Arcade games are packaged as zip files, most of which are composed of more than one individual 'ROM' files. That is why some resources refer to an individual arcade game as a ROM (like people use to describe a zipped game cartridge ROM) while other resources refer to an individual game as a ROM set, ROMset, or romset.
 
-mame2003-plus has the ability to generate an XML "DAT" file directly from the MAME Menu which you can access with the default input configuration by enabling the "MAME Menu" libretro core option.
+MAME 2003-Plus has the ability to generate an XML "DAT" file directly from the MAME Menu which you can access with the default input configuration by enabling the "MAME Menu" libretro core option.
 
 ### Step 1: Obtaining an XML DAT
 
