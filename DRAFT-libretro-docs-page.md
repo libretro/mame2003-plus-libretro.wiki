@@ -2,7 +2,9 @@
 
 ## Background
 
-MAME 2003-Plus (also referred to as MAME 2003+ and mame2003-plus) is a libretro arcade system emulator core with an emphasis on high performance and broad compatibility with mobile devices, single board computers, embedded systems, and similar platforms. In order to take advantage of the performance and lower hardware requirements of an earlier MAME architecture, MAME 2003-Plus began with the MAME 2003 codebase which is itself derived from xmame 0.78.
+MAME 2003-Plus (also referred to as MAME 2003+ and mame2003-plus) is a libretro arcade system emulator core with an emphasis on high performance and broad compatibility with mobile devices, single board computers, embedded systems, and similar platforms.
+
+In order to take advantage of the performance and lower hardware requirements of an earlier MAME architecture, MAME 2003-Plus began with the MAME 2003 codebase which is itself derived from xmame 0.78. Upon that base, MAME 2003-Plus contributors have backported support for an additional 350 games, as well as other functionality not originally present in the underlying codebase.
 
 Author(s): MAMEdev, MAME 2003-Plus team, et al (see [LICENSE.md](https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/LICENSE.md) and [CHANGELOG.md](https://raw.githubusercontent.com/libretro/mame2003-plus-libretro/master/CHANGELOG.md))
 
@@ -29,7 +31,7 @@ zip
 > **What is a romset?**
 > Arcade games are packaged as zip files, most of which are composed of more than one individual 'ROM' files. That is why some resources refer to an individual arcade game as a ROM (like people use to describe a zipped game cartridge ROM) while other resources refer to an individual game as a ROM set, ROMset, or romset.
 
-MAME 2003-Plus has the ability to generate an XML "DAT" file directly from the MAME Menu which you can access with the default input configuration by enabling the "MAME Menu" libretro core option.
+MAME 2003-Plus has the ability to generate an XML "DAT" file directly from the [MAME menu](#MAME-menu).
 
 ### Step 1: Obtaining an XML DAT
 
@@ -147,7 +149,7 @@ The first value listed for the core option represents the default. "Restart" ind
 
 ## MAME 2003-Plus Features
 
-### MAME UI menu
+### MAME Menu
 
 In MAME 2003-Plus, the MAME menu can be accessed users by enabling it in the core options. If your input mode is set to allow input to the `mame_keyboard` interface, you can also enter the menu by pressing the `Tab` key. Note: If you rebind MAME global inputs ('Input (general)'), it will update a file in  ``` /libretro savefile dir/mame2003-plus/cfg/ ```   **default.cfg**.
 
