@@ -24,6 +24,50 @@ MAME 2003
 
 zip
 
+## Building romsets for MAME 2003-Plus
+
+**MAME 2003-Plus was originally built from the MAME 0.78 codebase, meaning that 95% or more of MAME 0.78 romsets will work as-is in MAME 2003-Plus, where they immediately benefit from its bugfixes and other improvements.** In order to play the new games and games which received ROM updates in mame2003-plus, you will need to find or build the correct romsets.
+
+> **What is a romset?**
+> Arcade games are packaged as zip files, most of which are composed of more than one individual 'ROM' files. That is why some resources refer to an individual arcade game as a ROM (like people use to describe a zipped game cartridge ROM) while other resources refer to an individual game as a ROM set, ROMset, or romset.
+
+mame2003-plus has the ability to generate an XML "DAT" file directly from the MAME Menu which you can access with the default input configuration by enabling the "MAME Menu" libretro core option.
+
+### Step 1: Obtaining an XML DAT
+
+DAT files describe the exact ROM contents that the emulator needs including filenames, file sizes, and checksums to verify contents are not incorrect or corrupt. mame2003-plus has the ability to generate an XML "DAT" file from the MAME Menu. When `mame_keyboard` input is enabled, you can enter the MAME menu by pressing the `Tab` key. With any input mode, you can also access the MAME menu by turning it on as a core option.
+
+### Step 2: Finding a source for ROMs
+A complete MAME 0.78 romset and CHD collection along with a complete MAME 0.139 romset collection together include nearly all ROMs needed to rebuild a complete collection of MAME 2003-Plus romsets. That being said, there is also support for hack, homebrew, and public domain arcade romsets from HBMAME as well as support for recent NeoGeo UniBIOS releases.
+
+In order to build a complete MAME 2003-Plus collection, the ideal ingredients are:
+* The most recent MAME full romset collection
+* MAME 0.78 CHD collection
+* The most recent HBMAME full romset collection
+* The MAME "Rollback" romset collection
+* The NeoGeo UniBIOS 3.3, freely available at http://unibios.free.fr/
+
+### Step 3: Building MAME 2003-Plus romsets
+Refer to [Validating, Rebuilding, and Filtering ROM Collections](https://github.com/RetroPie/RetroPie-Setup/wiki/Validating,-Rebuilding,-and-Filtering-ROM-Collections) for details on how to configure ClrMamePro to use your sources as "rebuild" folders.
+
+We recommend the "Full Non-Merged" format, where each romset zip files includes all the files needed to run each game, including any ROMs from 'parent' ROM sets and BIOS sets. To configure ClrMamePro to validate or rebuild a Full Non-Merged collection, use "Non-Merged" mode and disable "Separate BIOS Sets" from the "Advanced" menu in both ClrMamePro's Rebuild and Scanner menus.
+
+#### WORD TO THE WISE ABOUT CLRMAMEPRO SETTINGS
+ClrMamePro remains the most popular tool for rebuilding MAME romsets, at least for now. That said, ClrMamePro is focused on supporting more recent MAME versions so there are at least two things to know if you are using ClrMamePro to generate a mame2003-plus set:
+
+1. If you are scanning CHDs, go to `Settings` -> `Compressor` -> `CHDMan` tab and change `Req. CHD Version` to `3`.
+2. If you are using the suggested setting of `Disable Separate BIOS Sets` then ClrMamePro will report the BIOS romset files as missing even though you told the program you don't want them. mame2003-plus incorporates 15 different kinds of BIOS romsets, so it is normal to see a ClrMamePro message like this after a clean and complete scan: `You are missing 15 of 4831 known mame2003-plus.xml sets (+ BIOS sets)`
+
+### Sourcing CHDs
+
+MAME 2003-Plus uses exactly the same MAME 0.78 CHDs (CHD v3) as MAME 2003. 
+
+### Sourcing Samples
+
+Generally MAME 2003-Plus uses the same samples as mame2003 however there are some exceptions. It should also be mentioned that the new CD soundtrack samples are not circulated as part of any common packs.
+
+Sample sourcing docs are a work in progress.
+
 ## BIOS
 
 BIOS romsets are not needed when using "Full Non-Merged" arcade romsets. For "Split" and "Non-Merged" romsets, place the BIOS in the same directory as the game romset.
@@ -49,7 +93,32 @@ BIOS romsets are not needed when using "Full Non-Merged" arcade romsets. For "Sp
 
 ### Core options
 
+The first value listed for the core option represents the default. "Restart" indicates that the core must be restarted in order for changes to that option to take effect.
 
+* **Frameskip**: `0|1|2|3|4|5`
+* **Input interface**: `retropad|mame_keyboard|simultaneous`
+* **RetroPad Layout**: `modern|SNES|MAME classic`
+* **Mouse Device**: `mouse|pointer|disabled` - Switch between mouse (e.g. hardware mouse, trackball, etc), pointer (touchpad, touchscreen, lightgun, etc), or disabled. Defaults to `pointer` in iOS.
+* **Show Lightgun crosshair**: `enabled|disabled`
+* **Display MAME menu** `disabled|enabled`
+* **Brightness**: `1.0|0.2|0.3|0.4|0.5|0.6|0.7|0.8|0.9|1.1|1.2|1.3|1.4|1.5|1.6|1.7|1.8|1.9|2.0`
+* **Gamma correction**: `1.2|0.5|0.6|0.7|0.8|0.9|1.1|1.2|1.3|1.4|1.5|1.6|1.7|1.8|1.9|2.0`
+* **Use Backdrop artwork** (Restart): `disabled|enabled`
+* **Specify BIOS region** (Restart): `default|asia|asia-aes|debug|europe|europe_a|japan|japan_a|japan_b|taiwan|us|us_a|uni-bios.10|uni-bios.11|uni-bios.13|uni-bios.20`
+* **Share 2 player dial controls across one X/Y device**: `disabled|enabled` - Some dial/spinner hardware are actually one device with one axis for each player. This supports that setup, by invisibly breaking down the normal mouse x/y into two separate inputs.
+* **Dual Joystick Mode (Players 1 & 2)**: `disabled|enabled` - Player 1 uses Joysticks 1 & 2, Player 2 uses Joysticks 3 & 4
+* **Right Stick to Buttons**: `enabled|disabled` - Invisibly remap the retropad's right analog stick to serve as buttons
+* **TATE Mode**: `disabled|enabled` - Enable if rotating display for vertically oriented games (Pac-Man, Galaga, etc). Requires `video_allow_rotate = "false"` cfg setting in RetroArch.
+* **EXPERIMENTAL: Vector resolution multiplier**: (Restart) `1|2|3|4|5|6`
+* **EXPERIMENTAL: Vector antialias**: `disabled|enabled`
+* **Vector translucency**: `enabled|disabled`
+* **EXPERIMENTAL: Vector beam width**: `1|2|3|4|5`
+* **Vector flicker**: `20|0|10|20|30|40|50|60|70|80|90|100`,
+* **Vector intensity**: `1.5|0.5|1|2|2.5|3`
+* **EXPERIMENTAL: Skip ROM verification**: (Restart) `disabled|enabled`
+* **Sample Rate (KHz)**: `48000|8000|11025|22050|44100` - Change this manually only for specific reasons. The audio sample rate has far-reaching consequences.
+* **MK2/MK3 DCS Speedhack**: `enabled|disabled` - Speedhack for the Midway sound hardware used in Mortal Kombat 2, 3 and others. Improves performance in these games.
+* **Skip Warnings**: `disabled|enabled`
 
 -----------
 
@@ -80,9 +149,7 @@ BIOS romsets are not needed when using "Full Non-Merged" arcade romsets. For "Sp
 
 ### MAME UI menu
 
-PLACEHOLDER
-If you rebind MAME global inputs ('Input (general)'), it will update a file in  ``` /libretro savefile dir/mame2003-plus/cfg/ ```   **default.cfg**.
-
+In MAME 2003-Plus, the MAME menu can be accessed users by enabling it in the core options. If your input mode is set to allow input to the `mame_keyboard` interface, you can also enter the menu by pressing the `Tab` key. Note: If you rebind MAME global inputs ('Input (general)'), it will update a file in  ``` /libretro savefile dir/mame2003-plus/cfg/ ```   **default.cfg**.
 
 ## Controllers
 
