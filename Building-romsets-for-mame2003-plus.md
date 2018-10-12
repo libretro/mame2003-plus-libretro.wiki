@@ -1,1 +1,0 @@
-This 'building romsets' doc is now part of the official mame2003-plus core docs at https://docs.libretro.com/
