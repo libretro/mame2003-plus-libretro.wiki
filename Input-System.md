@@ -1,38 +1,4 @@
-# Purpose
 
-mame2003-plus emulates thousands of games, many of which have unique control layouts. These games are emulated on more than a thousand variations of arcade hardware. The purpose of the input system is to communicate input from the user's physical controls through the libretro frontend, the mame2003-plus emulator core, and into the emulated game itself.
-
-No system of default input mappings can address the full range of emulated games and supported controls. Some degree of per-game customization should ways be expected. However, to the extent possible it is also within the purpose of the mame2003-plus input system to attempt to provide predictable and meaningful defaults for input across this wide range.
-
-# Input System
-
-## RetroPad Input Modes
-
-### Gamepad
-
-The `gamepad` layout sets mame2003-plus to the same input configration as Final Burn Alpha (FBA). This layout is the fight stick & pad layout popularized by Street Fighter IV and assumes an 8+ button controller. Gamepad is also and alternative xbox/PSX-style layout for Street Fighter 2. https://github.com/libretro/mame2003-plus-libretro/blob/master/metadata/wipcontrols/modern.png
-
-## 6-Button
-6 button is for snes pad (sf2 layout) and 6 button arcade panels arcade panels should be mapped like below
-https://github.com/libretro/mame2003-plus-libretro/blob/master/metadata/wipcontrols/snesmapping.png
-
-8 button is a mapping of an arcade panel that is configured like this:
-https://github.com/libretro/mame2003-plus-libretro/blob/master/metadata/wipcontrols/10PANEL.png
-
-
-
-
-if you want keyboard to controls to work like the old mame2003 you need to go to rgui->options and change input interface to simultaneous,
-
-## 8-Button
-
-### Classic
-
-The `classic` input mode has the same default mapping as Final Burn Alpha's "classic" mapping -- both of which are based on mainline MAME's default Xbox 360 controller layout. This layout is not a good match for 6-button fighters, but may suit other games.
-
-## Keyboard Input
-
-`mame_keyboard` sets the core to process keyboard input directly through the legacy "MAME" keyboard interface. Use this input mode only if your input device is seen as a keyboard, including some arcade control panel hardware.
 
 # Connecting MAME input to libretro input 
 
