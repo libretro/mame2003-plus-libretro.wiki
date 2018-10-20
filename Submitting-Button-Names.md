@@ -40,13 +40,9 @@ In this case, we were able to incorporate some of the **control.dat** metadata w
 ```c
 const struct ControlInfo sf2_ctrl =
 {
-  2, /* num_players */
   false, /* alternating_controls */
-  true, /* mirrored_controls */
-  false, /* has_tilt */
-  false, /* has_cocktail_dipswitch */
-  false, /* uses_service */
-  "", /* control_details */
+  true,  /* mirrored_controls */
+  "",    /* control_details */
   &sf2_get_btn
 };
 
@@ -74,7 +70,7 @@ const char *sf2_get_btn(int type)
 ```
 
 ### Driver Declaration
-Then you indicate the change for the appropriate romsets by adding a new letter to the macro name and adding a function pointer to the struct.
+Then you indicate the change for the appropriate romsets by adding a new letter (`C`) to the macro name and adding a function pointer to the struct. **In other words, the `GAME` driver macro becomes `GAMEC`.**
 
 #### Before:
 ```c
@@ -86,7 +82,7 @@ GAME(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "
 GAMEC(1991, sf2,      0,        sf2,      sf2,      cps1,     ROT0,   "Capcom", "Street Fighter II - The World Warrior (World 910522)", &sf2_ctrl, NULL )
 ```
 
-**Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros.**
+**Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros. If this game also had an NVRAM bootstrap, the bootstrap would be included rather than NULL.**
 
 ## Stone Ball Example
 
@@ -95,12 +91,8 @@ In this case we do not currently have much control metadata, so the implementati
 ```c
 const struct ControlInfo stonebal_ctrl =
 {
-  0, /* num_players */
   false, /* alternating_controls */
   false, /* mirrored_controls */
-  false, /* has_tilt */
-  false, /* has_cocktail_dipswitch */
-  false, /* uses_service */
   "", /* control__details */
   &stonebal_get_btn
 };
@@ -130,4 +122,4 @@ GAME( 1994, stoneba2, stonebal, stonebal, stonebal, stonebal, ROT0, "Art and Mag
 GAMEC( 1994, stonebal, 0,        stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (4 Players)", &stonebal_ctrl, NULL )
 GAMEC( 1994, stoneba2, stonebal, stonebal, stonebal, stonebal, ROT0, "Art and Magic", "Stone Ball (2 Players)", &stonebal_ctrl, NULL )
 ```
-**Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros.**
+**Note that a `NULL` is also added to the end of the macro. That parameter is used for NVRAM bootstraps. The same driver macro is used for adding controls and bootstraps in order to avoid having more and more macros. If this game also had an NVRAM bootstrap, the bootstrap would be included rather than NULL.**
