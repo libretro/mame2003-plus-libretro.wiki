@@ -93,7 +93,7 @@ const struct ControlInfo stonebal_ctrl =
 {
   false, /* alternating_controls */
   false, /* mirrored_controls */
-  "", /* control__details */
+  "",    /* control__details */
   &stonebal_get_btn
 };
 
