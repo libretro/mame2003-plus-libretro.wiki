@@ -14,10 +14,8 @@ Placeholder
 
 ## Need bounty donations and coders
 
-### RetroArch MAME artwork support
-
 ### Mirrored and flipped video
 
-### Analog input
+### Analog control API support
 
-### Lightgun
+### Lightgun API support
