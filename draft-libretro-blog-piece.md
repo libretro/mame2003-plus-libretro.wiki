@@ -27,6 +27,8 @@ Placeholder
 
 ### Mirrored video
 
+### Improve compatibility with Neo Geo Unibios 3.3
+
 ### Analog input API
 
 ### Lightgun input API
