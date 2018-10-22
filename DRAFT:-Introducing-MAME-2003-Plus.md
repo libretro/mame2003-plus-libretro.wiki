@@ -36,6 +36,9 @@ Out Run
 ### Content-aware core options
 
 
+### 4-way joystick simulation
+
+
 ### Content-aware control names and control mapping
 
 SF2 example of control names
