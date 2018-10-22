@@ -1,4 +1,4 @@
-## Introducing MAME 2003-Plus: a high-performance Arcade emulator core
+# Introducing MAME 2003-Plus: a high-performance Arcade emulator core
 
 If you have checked the RetroArch core downloader or the buildbot during the last six months, you may have noticed a new entry in the "Arcade" section. MAME 2003-Plus (also referred to as MAME 2003+ and mame2003-plus) is a arcade emulator core with an emphasis on high performance and broad compatibility with mobile devices, single board computers, embedded systems, and similar platforms.
 
