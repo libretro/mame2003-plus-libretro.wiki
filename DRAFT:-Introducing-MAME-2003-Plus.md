@@ -24,7 +24,14 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 ## Feature highlights
 
 ### Alternate CD Soundtrack Support
+Double Dragon
+Final Fight
+Mortal Kombat
+Michael Jackson's Moonwalker
+NBA Jam
+Out Run
 
+![Out Run snapshot](https://user-images.githubusercontent.com/19554678/47300715-2e8fb180-d5eb-11e8-98a5-3953c203cce9.png)
 
 ### Content-aware core options
 
