@@ -4,20 +4,22 @@ If you have checked the RetroArch core downloader or the buildbot during the las
 
 In order to take advantage of the performance and lower hardware requirements of an earlier MAME architecture, MAME 2003-Plus began with the MAME 2003 codebase which is itself derived from xmame 0.78. Upon that base, MAME 2003-Plus contributors have backported support and bugfixes for several hundred additional games as well as other functionality not originally present in MAME 0.78.
 
-### Comparison to other MAME emulator cores
+## Comparison to other MAME emulator cores
 
 One of the things that makes MAME 2003-Plus distinct from the other existing libretro MAME cores is an emphasis on full integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system (although the legacy system can still be activated via core options!)
 
 MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the **Service Menu** and Lunar Landar does not need to go through an NVRAM reset process before it is playable the first time.
 
-
-
-How to add the core in RetroArch
-
-How to add the core in RetroPie
-
 ## New and fixed games
-Check the CHANGELOG
+
+There is a long tradition in Arcade emulation of producing platform-specific and performance-optimized MAME builds. With the leadership of **arcadez**, MAME 2003-Plus has benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
+
+## Getting started with MAME 2003-Plus
+
+* **RetroArch**: MAME 2003-Plus can be installed from the RetroArch buildbot via RA's builtin core updater.
+* **RetroPie**: MAME 2003-Plus can be installed in RetroPie in the **Experimental** section of **RetroPie-Setup**.
+
+[Documentation for this core](https://docs.libretro.com/library/mame2003_plus/) can be found in the libretro docs.
 
 ## Awesome features
 
