@@ -8,7 +8,7 @@ In order to take advantage of the performance and lower hardware requirements of
 
 One of the things that makes MAME 2003-Plus distinct from the other existing libretro MAME cores is an emphasis on full integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system (although the legacy system can still be activated via core options!)
 
-MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the **Service Menu** and Lunar Landar does not need to go through an NVRAM reset process before it is playable the first time.
+MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the **Service Menu** and Lunar Lander does not need to go through an NVRAM reset process before it is playable the first time.
 
 ## New and fixed games
 
@@ -21,9 +21,10 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 
 [Documentation for this core](https://docs.libretro.com/library/mame2003_plus/) can be found in the libretro docs.
 
-## Awesome features
+## Feature highlights
 
 ### Alternate CD Soundtrack Support
+
 
 ### Content-aware core options
 
@@ -39,12 +40,13 @@ Placeholder
 
 ### NVRAM bootstraps
 
+
 ## Need bounty donations and coders
 
 ### Mirrored video
 
 ### Improve compatibility with Neo Geo Unibios 3.3
 
-### Analog input API
+### Analog controller support
 
-### Lightgun input API
+### Lightgun support
