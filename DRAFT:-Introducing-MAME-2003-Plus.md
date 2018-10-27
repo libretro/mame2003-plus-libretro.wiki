@@ -6,7 +6,7 @@ MAME 2003-Plus began with the MAME 2003 codebase, which is itself derived from x
 
 ## Comparison to other MAME emulator cores
 
-One of the things that makes MAME 2003-Plus distinct from the other existing libretro MAME cores is an emphasis on full integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system (although legacy remapping can still be activated via core options).
+One of the things that makes MAME 2003-Plus distinct from the other existing libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system.
 
 MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the **Service Menu** and Lunar Lander does not need to go through an NVRAM reset process before it is playable the first time.
 
@@ -16,7 +16,7 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 
 ## Getting started with MAME 2003-Plus
 
-* **RetroArch**: MAME 2003-Plus can be installed from the RetroArch buildbot via RA's builtin core updater.
+* **RetroArch**: MAME 2003-Plus can be installed from the RetroArch buildbot via the core updater.
 * **RetroPie**: MAME 2003-Plus can be installed in RetroPie in the **Experimental** section of **RetroPie-Setup**.
 
 [Documentation for this core](https://docs.libretro.com/library/mame2003_plus/) can be found in the libretro docs.
@@ -24,14 +24,22 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 ## Feature highlights
 
 ### Alternate CD Soundtrack Support
-Double Dragon
-Final Fight
-Mortal Kombat
-Michael Jackson's Moonwalker
-NBA Jam
-Out Run
+The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports hack/alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
 
 ![Out Run snapshot](https://user-images.githubusercontent.com/19554678/47300715-2e8fb180-d5eb-11e8-98a5-3953c203cce9.png)
+
+These alternate soundtracks are enabled by first placing the appropriate audio sample pack within the mame2003-plus subdirectory of the libretro system path, and then activating the `Use CD Soundtrack` core option.
+
+* Double Dragon
+* Final Fight
+* Mortal Kombat
+* Michael Jackson's Moonwalker
+* NBA Jam
+* Out Run
+
+KMFDManic has created videos showing off the alternate soundtracks, including:
+* Final Fight, Mortal Kombat, and NBA Jam - https://www.youtube.com/watch?v=VW_ompmEsEE
+* Out Run - https://youtu.be/G-YO7nJMKqE?t=108
 
 ### Content-aware core options
 
