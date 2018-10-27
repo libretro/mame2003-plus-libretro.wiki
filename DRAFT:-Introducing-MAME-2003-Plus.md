@@ -10,7 +10,7 @@ MAME 2003-Plus began with the MAME 2003 codebase, which is itself derived from x
 
 One of the things that makes MAME 2003-Plus distinct from the other existing libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system.
 
-MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the **Service Menu** and Lunar Lander does not need to go through an NVRAM reset process before it is playable the first time.
+MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. In this core, Mortal Kombat 2 plays at an appropriate volume when first launched rather than requiring use of the `Service Menu` and Lunar Lander does not need to go through an NVRAM reset process before it is playable the first time.
 
 ## New and fixed games
 ![Bubble Bobble: Lost Cave](https://user-images.githubusercontent.com/19554678/47605227-f8c74000-d9d1-11e8-8607-411de206af88.png)
@@ -51,7 +51,7 @@ KMFDManic has created videos showing off the alternate soundtracks, including:
 * Out Run - https://youtu.be/G-YO7nJMKqE?t=108
 
 ### Content-aware control names
-In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like "Button 1", "Button 2", etc.
+In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like `Button 1`, `Button 2`, etc.
 
 ![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
 
@@ -60,19 +60,22 @@ _Street Fighter 2 displays the proper names for controls like `Jump`, `Crouch`, 
 Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
 
 ### 4-way joystick simulation
-4-way joysticks are an essential aspect of the gameplay for many classic arcade titles including games like Donkey Kong, Pac Man, and Q-Bert. Because modern joysticks generally use 16-way designs, it is impossible to play these games well.  MAME 2003-Plus includes a core option to toggle 4-way joystick simulation. When enabled, this logic analyzes input from 16-way digital joysticks in order to render its position as if the joystick had a 4-way design. This simulation is not as close to the original as using a real 4-way joystick, but it can make a significant improvement to playability.
+4-way joysticks are an essential aspect of the gameplay for many classic arcade titles including games like Donkey Kong, Pac Man, and Q-Bert. Because modern joysticks generally use 16-way designs, it is usual impossible to play these games well without special hardware.  MAME 2003-Plus includes a core option to toggle 4-way joystick simulation. When enabled, this logic analyzes input from 16-way digital joysticks in order to render its position as if the joystick had a 4-way design. This simulation is not as close to the original as using a real 4-way joystick, but it can make a significant improvement to playability.
 
 ![qbert](https://user-images.githubusercontent.com/19554678/47606567-f7eada00-d9e2-11e8-85f8-4882e86fbae4.png)
 
 _Q-Bert is one of the many classic arcade games intended for a 4-way joystick._
 
-## Need bounty donations and coders
+## Help needed!
+MAME 2003-Plus is fortunate to have a small but active group of developers making contributions. However, there are several important opportunities to improve MAME 2003-Plus and its integration with the libretro API that are still to be addressed. New coders interested in working on these issues are very welcome to introduce themselves in the [github issue tracker](https://github.com/libretro/mame2003-plus-libretro/issues) or in the #programming channel of [the libretro Discord server](https://discordapp.com/invite/C4amCeV).
+
+For those who are note able to contribute code to these issues, crowd-sourced "bounties" are available that allow folks to donate to a pool of funds which is awarded to the coder who can complete the project. If you find yourself enjoying MAME 2003-Plus, please consider making a donation in any amount to one of the open bounties.
 
 ### Mirrored video
-
-### Improve compatibility with Neo Geo Unibios 3.3
-![Unibios 3.3 screenshot](https://user-images.githubusercontent.com/19554678/47302176-d0fd6400-d5ee-11e8-9e85-9279afc6d06b.png)
 
 ### Analog controller support
 
 ### Lightgun support
+
+### Improve compatibility with Neo Geo Unibios 3.3
+![Unibios 3.3 screenshot](https://user-images.githubusercontent.com/19554678/47302176-d0fd6400-d5ee-11e8-9e85-9279afc6d06b.png)
