@@ -72,15 +72,13 @@ MAME 2003-Plus is fortunate to have a small but active group of developers makin
 For those who are note able to contribute code to these issues, crowd-sourced "bounties" are available that allow folks to donate to a pool of funds which is awarded to the coder who can complete the project. If you find yourself enjoying MAME 2003-Plus, please consider making a donation in any amount to one of the open bounties.
 
 ### Mirrored video
-There are a number of arcade games that projected their video by means of a mirror. In order to emulate this setup, MAME 0.78 incorporates video flip/mirroring code that has not functional in MAME 2003 or MAME 2003-plus. [Contribute to the bounty](https://www.bountysource.com/issues/65054242-bounty-10-implement-internal-mame-video-flip-mirroring) or [read the corresponding github issue](https://github.com/libretro/mame2003-libretro/issues/386).
-
 ![img_20180527_155554194](https://user-images.githubusercontent.com/16081693/40593014-42536570-61f3-11e8-973e-a8dc420c40f8.jpg)
 
 _This incorrectly mirrored "Lethal Enforcers" image from a user bug report demonstrates the issue._
+There are a number of arcade games that projected their video by means of a mirror. In order to emulate this setup, MAME 0.78 incorporates video flip/mirroring code that has not functional in MAME 2003 or MAME 2003-plus. [Contribute to the bounty](https://www.bountysource.com/issues/65054242-bounty-10-implement-internal-mame-video-flip-mirroring) or [read the corresponding github issue](https://github.com/libretro/mame2003-libretro/issues/386).
 
 ### Analog controller support
+Currently MAME 2003-Plus only supports analog controls in RetroArch by virtue of the fact that RetroArch  passes on some analog input data to the core regardless of whether the core has implemented the analog interface. It is out-of-spec behavior and it also doesn't encompass the full analog functionality of the libretro analog controls API. This bounty entails implementing that analog API. [Contribute to the bounty](https://www.bountysource.com/issues/64777052-implement-analog-retropad-controls) or [read the corresponding github issue](https://github.com/libretro/mame2003-plus-libretro/issues/399).
 
 ### Lightgun support
-
-### Improve compatibility with Neo Geo Unibios 3.3
-![Unibios 3.3 screenshot](https://user-images.githubusercontent.com/19554678/47302176-d0fd6400-d5ee-11e8-9e85-9279afc6d06b.png)
+Because MAME 2003-Plus does not yet implement the relatively new libretro lightgun API, the core currently supports lightguns only if they are configured to emulate a mouse. This bounty entails implementing the lightgun API. [Bounty contributions make a difference - please donate at this link today to support this feature](https://www.bountysource.com/issues/64777392-bounty-implement-libretro-lightgun-api)
