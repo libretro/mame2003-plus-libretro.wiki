@@ -4,6 +4,11 @@
 
 Starting about six months ago, RetroArch users may have noticed a new entry in the "Arcade" section of the libretro core updater. MAME 2003-Plus is a arcade emulator in which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro supported platforms including mobile devices, single board computers, and consoles.
 
+![dynagear](https://user-images.githubusercontent.com/19554678/47607159-7c8d2680-d9ea-11e8-944b-209c5048accf.png)
+![ddp3a](https://user-images.githubusercontent.com/19554678/47607161-7f881700-d9ea-11e8-8be5-23de5201a1b6.png)
+
+_Newly-supported games include **Dyna Gears** and **DoDonPachi Dai-Ou-Jou**_
+
 Unlike other MAME libretro cores, MAME 2003-Plus is in active development, with usability improvements and fixes on a weekly basis. The core offers libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to "Second Instance" mode.
 
 MAME 2003-Plus is part of a lineage of codebase forks and ports: this core began with the MAME 2003 codebase, which is itself derived from xmame 0.78, the X11/Unix port of MAME 0.78. Upon that base, MAME 2003-Plus contributors have backported new drivers and substantial bugfixes for several hundred additional games. 
@@ -17,7 +22,7 @@ MAME 2003-Plus also strives to be as easy to start working with as possible. For
 ## New and fixed games
 ![Bubble Bobble: Lost Cave](https://user-images.githubusercontent.com/19554678/47605227-f8c74000-d9d1-11e8-8607-411de206af88.png)
 
-_Screenshot of Bubble Bobble: Lost Cave, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
+_Screenshot of **Bubble Bobble: Lost Cave**, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
 
 There is a long tradition in Arcade emulation of producing platform-specific and performance-optimized MAME builds. With the leadership of **arcadez**, MAME 2003-Plus has benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
 
@@ -59,7 +64,7 @@ In the same way that content-aware core options only appear when they are releva
 
 ![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
 
-_Street Fighter 2 displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`._
+_**Street Fighter 2** displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`._
 
 Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
 
@@ -68,7 +73,7 @@ Because MAME 200-Plus support for control names is partly derived from the third
 
 ![qbert](https://user-images.githubusercontent.com/19554678/47606567-f7eada00-d9e2-11e8-85f8-4882e86fbae4.png)
 
-_Q-Bert is one of the many classic arcade games intended for a 4-way joystick._
+_**Q-Bert** is one of the many classic arcade games intended for a 4-way joystick._
 
 ## Help needed!
 MAME 2003-Plus is fortunate to have a small but active group of developers making contributions. However, there are several important opportunities to improve MAME 2003-Plus and its integration with the libretro API that are still to be addressed. New coders interested in working on these issues are very welcome to introduce themselves in the [github issue tracker](https://github.com/libretro/mame2003-plus-libretro/issues) or in the #programming channel of [the libretro Discord server](https://discordapp.com/invite/C4amCeV).
@@ -78,7 +83,7 @@ For those who are note able to contribute code to these issues, crowd-sourced "b
 ### Mirrored video
 ![img_20180527_155554194](https://user-images.githubusercontent.com/16081693/40593014-42536570-61f3-11e8-973e-a8dc420c40f8.jpg)
 
-_This incorrectly mirrored "Lethal Enforcers" image from a user bug report demonstrates the issue._
+_This incorrectly mirrored **Lethal Enforcers** image from a user bug report demonstrates the issue._
 
 There are a number of arcade games that projected their video by means of a mirror. In order to emulate this setup, MAME 0.78 incorporates video flip/mirroring code that has not functional in MAME 2003 or MAME 2003-plus. [Contribute to the bounty](https://www.bountysource.com/issues/65054242-bounty-10-implement-internal-mame-video-flip-mirroring) or [read the corresponding github issue](https://github.com/libretro/mame2003-libretro/issues/386).
 
