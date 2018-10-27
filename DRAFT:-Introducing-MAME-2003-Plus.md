@@ -96,4 +96,6 @@ Because MAME 2003-Plus does not yet implement the relatively new libretro lightg
 
 ### Other current bounties
 
-* 
+* [Improve compatibility with the NeoGeo Unibios 3.3](https://github.com/libretro/mame2003-plus-libretro/issues/225)
+* [Enable Outrunners single screen mode](https://github.com/libretro/mame2003-libretro/issues/155)
+* [Add ability to remap the service button](https://github.com/libretro/mame2003-plus-libretro/issues/147)
