@@ -12,10 +12,10 @@ MAME 2003-Plus also strives to be as easy to start working with as possible. For
 
 ## New and fixed games
 ![Bubble Bobble: Lost Cave](https://user-images.githubusercontent.com/19554678/47605227-f8c74000-d9d1-11e8-8607-411de206af88.png)
-_Screenshot of Bubble Bobble: Lost Cave, a hacked version that arcadez backported to MAME 2003-Plus._
+
+_Screenshot of Bubble Bobble: Lost Cave, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
 
 There is a long tradition in Arcade emulation of producing platform-specific and performance-optimized MAME builds. With the leadership of **arcadez**, MAME 2003-Plus has benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
-
 
 
 ## Getting started with MAME 2003-Plus
