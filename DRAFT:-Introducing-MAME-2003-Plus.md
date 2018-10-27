@@ -1,3 +1,5 @@
+# DRAFT - NOT READY TO PUBLISH
+
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
 
 Starting about six months ago, RetroArch users may have noticed a new entry in the "Arcade" section of the libretro core updater. MAME 2003-Plus is a arcade emulator in which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro supported platforms including mobile devices, single board computers, and consoles.
@@ -27,6 +29,16 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 
 ## Feature highlights
 
+### Content-aware core options
+Because MAME 2003-Plus supports more than 4,000 games, there are a number of core options which only apply to a subset of the entire library. For example, there are several options to configure vector displays which have no effect for games with any other kind of displays. MAME 2003-Plus only presents core options to the frontend that are relevant to the game that is currently loaded.
+
+### Content-aware control names and control mapping
+In the same way 
+
+SF2 example of control names
+only the buttons and players for that particular content
+Invitation to help verify controls.c metadata for addition
+
 ### Alternate CD Soundtrack Support
 The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports hack/alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
 
@@ -45,22 +57,7 @@ KMFDManic has created videos showing off the alternate soundtracks, including:
 * Final Fight, Mortal Kombat, and NBA Jam - https://www.youtube.com/watch?v=VW_ompmEsEE
 * Out Run - https://youtu.be/G-YO7nJMKqE?t=108
 
-### Content-aware core options
-
-
 ### 4-way joystick simulation
-
-
-### Content-aware control names and control mapping
-
-SF2 example of control names
-only the buttons and players for that particular content
-Invitation to help verify controls.c metadata for addition
-
-### High quality vector rendering
-Placeholder
-
-### NVRAM bootstraps
 
 
 ## Need bounty donations and coders
