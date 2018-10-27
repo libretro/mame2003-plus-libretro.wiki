@@ -72,6 +72,11 @@ MAME 2003-Plus is fortunate to have a small but active group of developers makin
 For those who are note able to contribute code to these issues, crowd-sourced "bounties" are available that allow folks to donate to a pool of funds which is awarded to the coder who can complete the project. If you find yourself enjoying MAME 2003-Plus, please consider making a donation in any amount to one of the open bounties.
 
 ### Mirrored video
+There are a number of arcade games that projected their video by means of a mirror. In order to emulate this setup, MAME 0.78 incorporates video flip/mirroring code that has not functional in MAME 2003 or MAME 2003-plus. [Contribute to the bounty](https://www.bountysource.com/issues/65054242-bounty-10-implement-internal-mame-video-flip-mirroring) or [read the corresponding github issue](https://github.com/libretro/mame2003-libretro/issues/386).
+
+![img_20180527_155554194](https://user-images.githubusercontent.com/16081693/40593014-42536570-61f3-11e8-973e-a8dc420c40f8.jpg)
+
+_This incorrectly mirrored "Lethal Enforcers" image from a user bug report demonstrates the issue._
 
 ### Analog controller support
 
