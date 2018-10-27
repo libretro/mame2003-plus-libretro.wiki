@@ -4,7 +4,7 @@
 
 Starting about six months ago, RetroArch users may have noticed a new entry in the "Arcade" section of the libretro core updater. MAME 2003-Plus is a arcade emulator in which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro supported platforms including mobile devices, single board computers, and consoles.
 
-MAME 2003-Plus began with the MAME 2003 codebase, which is itself derived from xmame 0.78. Upon that base, MAME 2003-Plus contributors have backported support and substantial bugfixes for several hundred additional games. Unlike other MAME libretro cores, MAME 2003-Plus is in active development, with usability improvements and fixes being committed on a weekly basis. The core offers libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to "Second Instance" mode.
+MAME 2003-Plus began with the MAME 2003 codebase, which is itself derived from xmame 0.78. Upon that base, MAME 2003-Plus contributors have backported new drivers and substantial bugfixes for several hundred additional games. Unlike other MAME libretro cores, MAME 2003-Plus is in active development, with usability improvements and fixes on a weekly basis. The core offers libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to "Second Instance" mode.
 
 ## Comparison to other MAME emulator cores
 
@@ -32,15 +32,6 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 ### Content-aware core options
 Because MAME 2003-Plus supports more than 4,000 games, there are a number of core options which only apply to a subset of the entire library. For example, there are several options to configure vector displays which have no effect for games with any other kind of displays. MAME 2003-Plus only presents core options to the frontend that are relevant to the game that is currently loaded.
 
-### Content-aware control names
-In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like "Button 1", "Button 2", etc.
-
-![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
-
-_Street Fighter 2 displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`.
-
-Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
-
 ### Alternate CD Soundtrack Support
 The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports hack/alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
 
@@ -59,8 +50,21 @@ KMFDManic has created videos showing off the alternate soundtracks, including:
 * Final Fight, Mortal Kombat, and NBA Jam - https://www.youtube.com/watch?v=VW_ompmEsEE
 * Out Run - https://youtu.be/G-YO7nJMKqE?t=108
 
-### 4-way joystick simulation
+### Content-aware control names
+In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like "Button 1", "Button 2", etc.
 
+![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
+
+_Street Fighter 2 displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`._
+
+Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
+
+### 4-way joystick simulation
+4-way joysticks are an essential aspect of the gameplay for many classic arcade titles including games like Donkey Kong, Pac Man, and Q-Bert. Because modern joysticks generally use 16-way designs, it is impossible to play these games well.  MAME 2003-Plus includes a core option to toggle 4-way joystick simulation. When enabled, this logic analyzes input from 16-way digital joysticks in order to render its position as if the joystick had a 4-way design. This simulation is not as close to the original as using a real 4-way joystick, but it can make a significant improvement to playability.
+
+![qbert](https://user-images.githubusercontent.com/19554678/47606567-f7eada00-d9e2-11e8-85f8-4882e86fbae4.png)
+
+_Q-Bert is one of the many classic arcade games intended for a 4-way joystick._
 
 ## Need bounty donations and coders
 
