@@ -32,12 +32,14 @@ There is a long tradition in Arcade emulation of producing platform-specific and
 ### Content-aware core options
 Because MAME 2003-Plus supports more than 4,000 games, there are a number of core options which only apply to a subset of the entire library. For example, there are several options to configure vector displays which have no effect for games with any other kind of displays. MAME 2003-Plus only presents core options to the frontend that are relevant to the game that is currently loaded.
 
-### Content-aware control names and control mapping
-In the same way 
+### Content-aware control names
+In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like "Button 1", "Button 2", etc.
 
-SF2 example of control names
-only the buttons and players for that particular content
-Invitation to help verify controls.c metadata for addition
+![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
+
+_Street Fighter 2 displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`.
+
+Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
 
 ### Alternate CD Soundtrack Support
 The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports hack/alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
