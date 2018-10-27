@@ -1,17 +1,18 @@
 # DRAFT - NOT READY TO PUBLISH
 
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
+**Written by: markwkidd**
 
 Starting about six months ago, RetroArch users may have noticed a new entry in the "Arcade" section of the libretro core updater. MAME 2003-Plus is a arcade emulator in which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro supported platforms including mobile devices, single board computers, and consoles.
 
-Unlike other MAME libretro cores, MAME 2003-Plus is in active development, with usability improvements and fixes on a weekly basis. The core offers libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to "Second Instance" mode.
+Unlike other MAME libretro cores, MAME 2003-Plus is in active development, with usability improvements and fixes on a weekly basis. The core implements libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to "Second Instance" mode.
 
 ![dynagear](https://user-images.githubusercontent.com/19554678/47607159-7c8d2680-d9ea-11e8-944b-209c5048accf.png)
 ![ddp3a](https://user-images.githubusercontent.com/19554678/47607161-7f881700-d9ea-11e8-8be5-23de5201a1b6.png)
 
 _Newly-supported games include **Dyna Gears** and **DoDonPachi Dai-Ou-Jou**_
 
-MAME 2003-Plus is part of a lineage of codebase forks and ports: this core began with the MAME 2003 codebase, which is itself derived from xmame 0.78, the X11/Unix port of MAME 0.78. Upon that base, MAME 2003-Plus contributors have backported new drivers and substantial bugfixes for several hundred additional games. 
+MAME 2003-Plus is part of a lineage of codebase forks and ports: this core was forked from MAME 2003, which is itself derived from xmame 0.78, the X11/Unix port of MAME 0.78. In addition to the games supported by MAME 2003, MAME 2003-Plus contributors have backported new drivers and substantial bugfixes for several hundred additional games. 
 
 ## Comparison to other MAME emulator cores
 
@@ -42,7 +43,7 @@ While more than 95% of MAME 2003-Plus romsets are identical to MAME 2003 and MAM
 Because MAME 2003-Plus supports more than 4,000 games, there are a number of core options which only apply to a subset of the entire library. For example, there are several options to configure vector displays which have no effect for games with any other kind of displays. MAME 2003-Plus only presents core options to the frontend that are relevant to the game that is currently loaded.
 
 ### Alternate CD Soundtrack Support
-The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports hack/alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
+The NES Classic Mini and the SNES Classic Mini have an active hack and homebrew community which has helped make MAME 2003-Plus and other libretro cores available on that hardware. Thanks to KMFDManic, gpstar, and others in this community, MAME 2003-Plus supports alternate soundtracks for several popular arcade titles that were also released in other formats with high quality audio soundtracks.
 
 ![Out Run snapshot](https://user-images.githubusercontent.com/19554678/47300715-2e8fb180-d5eb-11e8-98a5-3953c203cce9.png)
 
@@ -60,16 +61,16 @@ KMFDManic has created videos showing off the alternate soundtracks, including:
 * Out Run - https://youtu.be/G-YO7nJMKqE?t=108
 
 ### Content-aware control names
-In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names instead of a generic label like `Button 1`, `Button 2`, etc.
+In the same way that content-aware core options only appear when they are relevant to the current game, MAME 2003-Plus has added support for content-aware control names. In other words, when remapping Street Fighter 2 controls, the libretro frontend can display the SF2 control names like `Strong Punch` and `Forward Kick` instead of a generic label like `Button 1`, `Button 2`, etc.
 
 ![sf2-content-aware-controls](https://user-images.githubusercontent.com/19554678/47606390-09cb7d80-d9e1-11e8-82c3-61070e9e8912.png)
 
 _**Street Fighter 2** displays the proper names for controls like `Jump`, `Crouch`, and `Strong Punch`._
 
-Because MAME 200-Plus support for control names is partly derived from the third-party MAME `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
+Because MAME 200-Plus support for control names is partly derived from the third-party `controls.dat` project, control names need to be verified by a human being before they are applied to individual romsets. As of October 2018, dozens of games have active control names, but hundreds more need to be double-checked before being enabled. Coders and users who are willing to learn basic github commands are [invited to join in this effort as volunteers](https://github.com/libretro/mame2003-plus-libretro/issues/237)!
 
 ### 4-way joystick simulation
-4-way joysticks are an essential aspect of the gameplay for many classic arcade titles including games like Donkey Kong, Pac Man, and Q-Bert. Because modern joysticks generally use 8-way designs, it is usual impossible to play these games well without special hardware.  MAME 2003-Plus includes a core option to toggle 4-way joystick simulation. When enabled, this logic analyzes input from 8-way digital joysticks in order to render its position as if the joystick had a 4-way design. This simulation is not as close to the original as using a real 4-way joystick, but it can make a significant improvement to playability.
+4-way joysticks are an essential aspect of the gameplay for many iconic arcade titles including games like Donkey Kong, Pac Man, and Q-Bert. Because modern joysticks generally use 8-way designs, it is usual impossible to play these games well without special hardware. MAME 2003-Plus includes a core option to toggle 4-way joystick simulation. When enabled, this logic analyzes input from 8-way digital joysticks in order to render its position as if the joystick had a 4-way design. This simulation is not as close to the original as using a real 4-way joystick, but it can make a significant improvement to playability.
 
 ![qbert](https://user-images.githubusercontent.com/19554678/47606567-f7eada00-d9e2-11e8-85f8-4882e86fbae4.png)
 
@@ -92,3 +93,7 @@ Currently MAME 2003-Plus only supports analog controls in RetroArch by virtue of
 
 ### Lightgun support
 Because MAME 2003-Plus does not yet implement the relatively new libretro lightgun API, the core currently supports lightguns only if they are configured to emulate a mouse. This bounty entails implementing the libretro lightgun API. [Bounty contributions make a difference - please donate at this link today to support this feature](https://www.bountysource.com/issues/64777392-bounty-implement-libretro-lightgun-api)
+
+### Other current bounties
+
+* 
