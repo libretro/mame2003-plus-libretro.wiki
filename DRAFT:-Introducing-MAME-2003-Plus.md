@@ -19,6 +19,8 @@ _Screenshot of Bubble Bobble: Lost Cave, a hacked romset that arcadez backported
 
 There is a long tradition in Arcade emulation of producing platform-specific and performance-optimized MAME builds. With the leadership of **arcadez**, MAME 2003-Plus has benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
 
+### Building correct romsets
+While more than 95% of MAME 2003-Plus romsets are identical to MAME 2003 and MAME 0.78 romsets and can be used as-is, new and fixed games require romsets that are built for use with this core. Unless you are already sure that you have a romset collection that is correctly built for MAME 2003-Plus, you can consult the official docs for [instructions on how to rebuild and verify your collection by using ClrMamePro](https://docs.libretro.com/library/mame2003_plus/#building-romsets-for-mame-2003-plus).
 
 ## Getting started with MAME 2003-Plus
 
