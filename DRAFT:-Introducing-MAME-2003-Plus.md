@@ -19,7 +19,7 @@ MAME 2003-Plus is part of a lineage of codebase forks and ports: this core was f
 
 _Screenshot of **Bubble Bobble: Lost Cave**, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
 
-There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. This core was first established when **arcadez** began working to add games to a new fork of MAME 2003. In addition to contributions from **arcadez**, the core has since then benefited from the contributions of new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
+There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. This core was first established when **arcadez** began adding games that were not available in MAME 0.78 to a new fork of the existing MAME 2003 emulator. In addition to contributions from **arcadez**, the core has since then benefited from the contributions of new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
 
 ## Comparison to other MAME emulator cores
 
