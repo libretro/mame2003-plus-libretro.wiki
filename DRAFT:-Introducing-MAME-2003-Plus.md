@@ -32,7 +32,7 @@ While more than 95% of MAME 2003-Plus romsets are identical to MAME 2003 and MAM
 
 As mentioned in the buliding romset docs linked above, a ClrMamePro-compatible XML DAT file is maintained in the MAME 2003-Plus repository for users to download. One of the new features added to core also allows users to generate their own DAT via the `MAME Menu`. Generating a DAT ensures that it is an exact match for the version of the core that you are using.
 
-![screenshot 2018-10-28 13 30 23](https://user-images.githubusercontent.com/19554678/47619576-a1e76680-dab6-11e8-8688-3e833250dac1.png)
+![screenshot 2018-10-28 13 30 23](https://user-images.githubusercontent.com/19554678/47619589-eb37b600-dab6-11e8-8b20-733d0a09b791.png)
 
 ## Getting started with MAME 2003-Plus
 
