@@ -3,7 +3,7 @@
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
 **Written by: markwkidd**
 
-Starting in Summer 2018, RetroArch added [MAME 2003-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of the `Core Updater`. MAME 2003-Plus is an arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores, MAME 2003-Plus is a fully-independent fork that is in active development.
+Starting in Summer 2018, RetroArch added [MAME 2003-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of its `Core Updater`. MAME 2003-Plus is a new arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores, MAME 2003-Plus is a fully-independent fork that is in active development.
 
 The core implements libretro functionality like savestates and netplay (when supported by the underlying MAME driver) and it is compatible with [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to `Second Instance` mode.
 
@@ -14,18 +14,18 @@ _Newly-supported games include **Dyna Gears** and **DoDonPachi Dai-Ou-Jou**_
 
 MAME 2003-Plus is part of a lineage of codebase forks and ports: this core was forked from MAME 2003, which is itself derived from Xmame 0.78, the X11/Unix port of MAME 0.78. In addition to the games supported by MAME 2003, MAME 2003-Plus contributors have backported new drivers and substantial bugfixes for several hundred additional games. 
 
-## Comparison to other MAME emulator cores
-
-One of the things that makes MAME 2003-Plus distinct from the other libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system.
-
-MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. That means in MAME 2003-Plus, **Mortal Kombat 2** is configured with an appropriate volume when first launched rather than requiring use of the `Service Menu`. With the help of a NVRAM bootstram, **Lunar Lander** does not need to go through an NVRAM reset process before it is playable the first time.
-
 ## New and fixed games
 ![Bubble Bobble: Lost Cave](https://user-images.githubusercontent.com/19554678/47605227-f8c74000-d9d1-11e8-8607-411de206af88.png)
 
 _Screenshot of **Bubble Bobble: Lost Cave**, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
 
-There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. With the leadership of **arcadez** -- who established MAME 2003-Plus -- the core has benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
+There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. This core began when **arcadez** began working to add games to a new fork of MAME 2003. In addition to contributions from **arcadez**, the core has since then benefited from the contributions of several new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
+
+## Comparison to other MAME emulator cores
+
+One of the things that makes MAME 2003-Plus distinct from the other libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system.
+
+MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. That means in MAME 2003-Plus, **Mortal Kombat 2** is configured with an appropriate volume when first launched rather than requiring use of the `Service Menu`. With the help of a NVRAM bootstram, **Lunar Lander** does not need to go through an NVRAM reset process before it is playable the first time.
 
 ### Building correct romsets
 While more than 95% of MAME 2003-Plus romsets are identical to MAME 2003 and MAME 0.78 romsets and can be used as-is, hnew and fixed games require romsets that are built for use with this core. Unless you are already sure that you have a romset collection that is correctly built for MAME 2003-Plus, you can consult the official docs for [instructions on how to rebuild and verify your collection by using ClrMamePro](https://docs.libretro.com/library/mame2003_plus/#building-romsets-for-mame-2003-plus).
