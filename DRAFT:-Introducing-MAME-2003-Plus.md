@@ -30,6 +30,10 @@ There is a long tradition in arcade emulation of producing platform-specific and
 ### Building correct romsets
 While more than 95% of MAME 2003-Plus romsets are identical to MAME 2003 and MAME 0.78 romsets and can be used as-is, hnew and fixed games require romsets that are built for use with this core. Unless you are already sure that you have a romset collection that is correctly built for MAME 2003-Plus, you can consult the official docs for [instructions on how to rebuild and verify your collection by using ClrMamePro](https://docs.libretro.com/library/mame2003_plus/#building-romsets-for-mame-2003-plus).
 
+As mentioned in the buliding romset docs linked above, a ClrMamePro-compatible XML DAT file is maintained in the MAME 2003-Plus repository for users to download. One of the new features added to core also allows users to generate their own DAT via the `MAME Menu`. Generating a DAT ensures that it is an exact match for the version of the core that you are using.
+
+![screenshot 2018-10-28 13 30 23](https://user-images.githubusercontent.com/19554678/47619576-a1e76680-dab6-11e8-8688-3e833250dac1.png)
+
 ## Getting started with MAME 2003-Plus
 
 * **RetroArch**: MAME 2003-Plus can be installed from the RetroArch buildbot via the `Core Updater`.
