@@ -1,7 +1,7 @@
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
 **Written by: markwkidd**
 
-In Summer 2018, RetroArch added to [MAME 200-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of its `Core Updater`. MAME 2003-Plus is a new arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores which remain fixed at one MAME version, MAME 2003-Plus is actively backporting more recent game drivers and features.
+In Summer 2018, RetroArch added [MAME 2003-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of its `Core Updater`. MAME 2003-Plus is a new arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores which remain fixed at one MAME version, MAME 2003-Plus is actively backporting more recent game drivers and features.
 
 MAME 2003-Plus implements libretro functionality like savestates and netplay when supported by the underlying MAME driver. The core currently has partial support for [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to `Second Instance` -- our goal is to support Run Ahead fully, as discussed later in this post.
 
