@@ -1,5 +1,3 @@
-# DRAFT - NOT READY TO PUBLISH
-
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
 **Written by: markwkidd**
 
