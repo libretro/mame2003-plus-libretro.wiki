@@ -3,7 +3,7 @@
 # Introducing MAME 2003-Plus: a high-performance libretro Arcade emulator
 **Written by: markwkidd**
 
-Starting in Summer 2018, RetroArch added [MAME 2003-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of its `Core Updater`. MAME 2003-Plus is a new arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores, MAME 2003-Plus is a fully-independent fork that is in active development.
+In Summer 2018, RetroArch added to [MAME 200-Plus](https://github.com/libretro/mame2003-plus-libretro) to the arcade section of its `Core Updater`. MAME 2003-Plus is a new arcade emulator core which prioritizes 1) usability and frontend integration, 2) performance, and 3) compatibility across the range of libretro-supported platforms including mobile devices, single board computers, and consoles. Unlike other libretro MAME cores which remain fixed at one MAME version, MAME 2003-Plus is actively backporting more recent game drivers.
 
 MAME 2003-Plus implements libretro functionality like savestates and netplay when supported by the underlying MAME driver. The core currently has partial support for [the RetroArch "Run Ahead" input latency reduction feature](https://docs.libretro.com/guides/runahead/) when Run Ahead is set to `Second Instance` -- our goal is to support Run Ahead fully, as discussed later in this post.
 
@@ -19,11 +19,11 @@ MAME 2003-Plus is part of a lineage of codebase forks and ports: this core was f
 
 _Screenshot of **Bubble Bobble: Lost Cave**, a hacked romset that arcadez backported to MAME 2003-Plus from MAME 0.202._
 
-There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. This core was first established when **arcadez** began adding games that were not available in MAME 0.78 to a new fork of the existing MAME 2003 emulator. In addition to contributions from **arcadez**, the core has since then benefited from the contributions of new and veteran MAME hackers and backporters. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
+There is a long tradition in arcade emulation of producing platform-specific and performance-optimized MAME builds. This core was first established when **arcadez** began adding games that were not available in MAME 0.78 to a new fork of the existing MAME 2003 emulator. In addition to contributions from **arcadez**, the core has also benefited from the contributions of new and veteran MAME hackers. [The most current list of new and fixed games can be found in the CHANGELOG](https://github.com/libretro/mame2003-plus-libretro/blob/master/CHANGELOG.md).
 
-## Comparison to other MAME emulator cores
+## Libretro integration and usability
 
-One of the things that makes MAME 2003-Plus distinct from the other libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro frontend API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system.
+One of the other things that makes MAME 2003-Plus distinct from the other libretro MAME cores is an emphasis on integration between MAME 2003-Plus and the libretro API. For example, this means that there is full support for remapping player controls in the libretro frontend rather than requiring users use the legacy MAME input binding system from standalone MAME.
 
 MAME 2003-Plus also strives to be as easy to start working with as possible. For example, this core incorporates a number of NVRAM "bootstraps" that pre-configure games with sensible default internal settings. That means in MAME 2003-Plus, **Mortal Kombat 2** is configured with an appropriate volume when first launched rather than requiring use of the `Service Menu`. With the help of a NVRAM bootstram, **Lunar Lander** does not need to go through an NVRAM reset process before it is playable the first time.
 
