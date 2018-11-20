@@ -1,12 +1,12 @@
 # Getting started with arcade emulation
 
-**Arcade emulation requires a different approach and often uses different terminology than console emulation.**
+**Planning an arcade emulator project requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation.**
 
 ## Overview
 
-ultiple arcade emulators and each emulator requires a specific romset to work.
+Multiple arcade emulators and each emulator requires a specific romset to work.
 
-Each emulator is optimised for different hardware and different games so read the following sections to know which emulator to use and subsequently which romset is required for that emulator.
+Each emulator is optimized for different hardware and different games so read the following sections to know which emulator to use and subsequently which romset is required for that emulator.
 
 ## Step 1: Choose your arcade emulator(s)
 
