@@ -1,6 +1,8 @@
 # Getting started with arcade emulation
 
-**Planning an arcade emulator project requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation.**
+**Arcade emulation requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation:**
+  1. Pick an arcade emulator to match your system
+  2. Find (or build) a matching collection of game romset files
 
 ## Overview
 
