@@ -60,4 +60,16 @@ Also, some "Split" format arcade romsets are dependent on files in other romset 
 ### Keep arcade romsets zipped
 Unlike some other systems, arcade romsets should remained zipped when used. If you extract arcade romsets, they won't work.
 
-[Validating, Rebuilding, and Filtering ROM Collections](Validating,-Rebuilding,-and-Filtering-ROM-Collections)
+### Crash Course in Arcade ROM terminology
+
+- **ROM, ROM set, and romset**: Arcade games are packaged as zip files, most of which are composed of more than one individual 'ROM' files. That is why some resources refer to an individual arcade game as a ROM (like people use to describe a zipped game cartridge ROM) while other resources refer to an individual game as a ROM set or romset.
+- **ROM version or ROM set version**: Each version of an arcade emulator must be used with ROMs that have the same exact version number. For example, MAME 0.37b5 ROMs are required by the MAME4ALL emulator, but will not work correctly with the lr-mame2010 emulator, which requires MAME 0.139 ROMs.
+- **Sample**: Some games require an additional zip file with recorded sounds or music in order for audio to work correctly. The path where these samples should be copied varies from emulator to emulator.
+- **CHD**: Some MAME games require data from an internal hard drive, CD-ROM, laserdisk, or other media in order to be emulated -- those forms of media are packaged as CHD files. CHD files should be copied to subfolders within the folder where the MAME ROM zips have been installed.
+
+In addition to having a version number, arcade ROMs can be formatted four ways:
+
+- **Full Non-merged**: All ROM sets can be used standalone because each zip contains all the files needed to run that game, including any ROMs from 'parent' ROM sets and BIOS sets. (ClrMamePro users: access through the "Advanced" button in the Rebuild and Scanner menus, then deselect "Separate BIOS sets". ClrMamePro will display those sets as missing in scans, but that is because all of their files will be distributed directly to the game romsets that need them.) **Full non-Merged ROM sets are the recommended format for RetroPie arcade emulators.**
+- **Non-merged ROM**: All ROM sets can be used standalone because each zip contains all the files needed to run that game, including any files from 'parent romsets'. The only exceptions are games which use BIOS ROMs, which are formatted as 'Split' and must be kept in the same folder as the game ROM set which uses it.
+- **Split**: Some ROM sets that are considered clones, translations, or bootlegs also require a "parent" ROM set to run. The parent is often the first or most common variant of a game. In some cases the parent is not the most popular or best working version of the game, however. For example, in a Split set pacman.zip (a clone), will not work without puckman.zip (its parent).
+- **Merged**: Clones are merged into the parent ROM zip, meaning that more than one game is stored per file. Merged ROM sets are not recommended.
