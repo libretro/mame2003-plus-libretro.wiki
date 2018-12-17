@@ -50,9 +50,7 @@ _Note: Secondary recommendations do not run at full speed on all systems in this
 Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
 
 ## Step 2: Use the correct version romsets for that emulator
-**For best results, start with a full ROM collection with a version that matches the emulator you're using. Full Non-Merged ROM sets are widely available and are the simplest romset format to get started with.**
-
-In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for.
+**For best results, start with a full ROM collection with a version that matches the emulator you're using. Full Non-Merged ROM sets are widely available and are the simplest romset format to get started with.** In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for. Also, individual romset downloads may not include required "Parent" romsets or required audio sample files.
 
 | Emulator | Required ROM Version |
 | :---: | :---: |
