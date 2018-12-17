@@ -50,11 +50,21 @@ _Note: Secondary recommendations do not run at full speed on all systems in this
 Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
 
 ## Step 2: Use the correct version romsets for that emulator
-**For best results, start with a full ROM collection with a version that matches the emulator you're using.**
+**For best results, start with a full ROM collection with a version that matches the emulator you're using. Full Non-Merged ROM sets are widely available and are the simplest romset format to get started with.**
 
 In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for.
 
-Also, some "Split" format arcade romsets are dependent on files in other romset zip files; for example Pac-Man is actually an american clone (the "Child" romset) of the original Japanese game Puck Man (the "Parent" romset). If you are using a Split formatted `pacman.zip` romset and don't also have `puckman.zip`, then Pac-Man will not work.
+| Emulator | Required ROM Version |
+| :---: | :---: |
+| Final Burn Alpha | FBA (latest version) |
+| Final Burn Alpha 2012 | FBA 0.2.97.24 |
+| MAME 2000 | MAME 0.37b5 |
+| MAME 2003 | MAME 0.78 |
+| MAME 2003-Plus | MAME 2003-Plus (latest version) |
+| MAME 2010 | MAME 0.139 |
+| MAME 2014 | MAME 0.159 |
+| MAME 2016 | MAME 0.174 |
+| MAME | MAME (latest version) |
 
 ### Keep arcade romsets zipped
 Unlike some other systems, arcade romsets should remained zipped when used. If you extract arcade romsets, they won't work.
@@ -68,7 +78,7 @@ Unlike some other systems, arcade romsets should remained zipped when used. If y
 
 In addition to having a version number, arcade ROMs can be formatted four ways:
 
-- **Full Non-merged**: All romsets can be used standalone because each zip contains all the files needed to run that game, including any ROMs from 'parent' ROM sets and BIOS sets. (ClrMamePro users: access through the "Advanced" button in the Rebuild and Scanner menus, then deselect "Separate BIOS sets". ClrMamePro will display those sets as missing in scans, but that is because all of their files will be distributed directly to the game romsets that need them.) **Full Non-Merged ROM sets are the simplest format for RetroPie arcade emulators.**
+- **Full Non-merged**: All romsets can be used standalone because each zip contains all the files needed to run that game, including any ROMs from 'parent' ROM sets and BIOS sets. (ClrMamePro users: access through the "Advanced" button in the Rebuild and Scanner menus, then deselect "Separate BIOS sets". ClrMamePro will display those sets as missing in scans, but that is because all of their files will be distributed directly to the game romsets that need them.)
 - **Non-merged ROM**: All romsets can be used standalone because each zip contains all the files needed to run that game, including any files from 'parent romsets'. The only exceptions are games which use BIOS ROMs, which are formatted as 'Split' and must be kept in the same folder as the game romset which uses it.
 - **Split**: Some romsets that are considered clones, translations, or bootlegs also require a "parent" romset to run. In some cases the parent is not the most popular or best working version of the game, however. For example, in a Split set pacman.zip (a clone), will not work without puckman.zip (its parent).
 - **Merged**: Clones are merged into the parent romset zip, meaning that more than one game is stored per file. Merged romsets are not supported by libretro cores.
