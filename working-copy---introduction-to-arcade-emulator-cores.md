@@ -10,11 +10,41 @@ The libretro core ecosystem includes a variety of arcade emulators, each with sp
 
 ## Step 1: Choose an arcade emulator to match your system
 
-RetroPie's arcade emulators come in two main flavors: [MAME](MAME) and [FinalBurn Alpha](FinalBurn-Alpha).
+There are two families of multi-system arcade emulator available as libretro cores: Final Burn Alpha (FBA) and MAME. These emulators are available in multiple versions to allow users to best match a core to their system.
 
-[MAME](MAME) is the most well-known and works with thousands of games. [FinalBurn Alpha](FinalBurn-Alpha) is optimized for classic beat-em-up games like those from [Neo Geo](Neo-Geo) and Capcom.
+**There are two principle criteria which affect arcade emulator core choice:**
+  * Processor performance requirements versus supported game library
+  * Frontend integration
 
-RetroPie includes multiple versions of both MAME and FinalBurn Alpha. Older versions require less processing power, but newer versions support more games.
+### Processor performance requirements versus supported game library
+As the years have passed, emulators have become able to recreate arcade games with more and more accuracy to the original system. Arcade emulators have also added support for emulating more games over time. Particularly with MAME cores, increasing emulation accuracy requires increasing amounts of processing power, meaning that cores based on more recent emulators require greater processor power than cores based on older versions.
+
+#### Ulta-low power devices
+For purposes of this guide, ultra-low power devices are those such as the Raspberry Pi 0 as well as older smartphones and tablets.
+
+| :---: | Recommended MAME Emulator | Recommended FB Alpha Emulator |
+| :---: | :---: | :---: |
+| Primary recommendation | mame2000 | fbalpha2012 |
+| Secondary recommendation* | mame2003-plus | fbalpha |
+
+* Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation.
+
+#### Low power devices
+Low power devices include single board computers like the Raspberry Pi2 and Raspberry Pi3; consoles like the original XBox, the PlayStation 3, Wii, WiiU, and Switch; modern smartphones and tablets; and desktop and laptop computers with processors from the Pentium 4/Athlon XP generation to the Sandy Bridge/K10 generation.
+
+| :---: | Recommended MAME Emulator | Recommended FB Alpha Emulator |
+| :---: | :---: | :---: |
+| Primary recommendation | mame2003-plus | fbalpha |
+| Secondary recommendation* | mame2010, mame2016 | N/A |
+
+* Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation.
+
+#### Full power devices
+Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
+
+### Frontend integration
+
+
 
 ## Step 2: Use the correct version romsets for that emulator
 **For best results, start with a full ROM collection with a version that matches the emulator you're using.**
