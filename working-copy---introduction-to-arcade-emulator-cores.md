@@ -34,7 +34,7 @@ For purposes of this guide, ultra-low power devices are those such as the Raspbe
 _Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
 
 #### Low power devices
-Low power devices include:
+For purposes of this guide, low power devices include:
   * Single board computers like the Raspberry Pi2 and Raspberry Pi3, Odroid-XU3/4, and Amlogic S905 boxes
   * Consoles like the original XBox, the PlayStation 3, Wii, WiiU, and Switch
   * Modern smartphones and tablets
