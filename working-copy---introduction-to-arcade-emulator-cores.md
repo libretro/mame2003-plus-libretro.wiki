@@ -17,8 +17,7 @@ There are two families of multi-system arcade emulator available as libretro cor
   * Processor performance requirements versus supported game library
 
 ### Frontend integration
-The arcade cores available 
-
+Among the libretro arcade cores, **Final Burn Alpha** and **MAME 2003-Plus** have the greatest amount of incorporation with the libretro frontend API. In practice, this means that more functionality like configuration, control mapping, fast-forward and rewind, screenshots, etc. are accessible through libretro frontends like RetroArch.
 
 ### Processor performance requirements versus supported game library
 As the years have passed, emulators have become able to recreate arcade games with more and more accuracy to the original system. Arcade emulators have also added support for emulating more games over time. Particularly with MAME cores, increasing emulation accuracy requires increasing amounts of processing power, meaning that cores based on more recent emulators require greater processor power than cores based on older versions.
@@ -28,8 +27,8 @@ For purposes of this guide, ultra-low power devices are those such as the Raspbe
 
 |  | Recommended MAME Emulator | Recommended FB Alpha Emulator |
 | :---: | :---: | :---: |
-| Primary recommendation | mame2000 | fbalpha2012 |
-| Secondary recommendation | mame2003-plus | fbalpha |
+| **Primary recommendation** | mame2000 | fbalpha2012 |
+| **Secondary recommendation** | mame2003-plus | fbalpha |
 
 _Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
 
@@ -42,8 +41,8 @@ For purposes of this guide, low power devices include:
 
 | | Recommended MAME Emulator | Recommended FB Alpha Emulator |
 | :---: | :---: | :---: |
-| Primary recommendation | mame2003-plus | fbalpha |
-| Secondary recommendation | mame2010, mame2016 | N/A |
+| **Primary recommendation** | mame2003-plus | fbalpha |
+| **Secondary recommendation** | mame2010, mame2016 | N/A |
 
 _Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
 
