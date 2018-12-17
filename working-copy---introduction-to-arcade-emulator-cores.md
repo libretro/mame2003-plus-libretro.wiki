@@ -2,15 +2,11 @@
 
 Arcade emulation requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation.
 
-**Process**:
+### Process
   1. Choose an arcade emulator to match your system
   2. Use the correct version romsets for that emulator
 
-## Overview
-
-Multiple arcade emulators and each emulator requires a specific romset to work.
-
-Each emulator is optimized for different hardware and different games so read the following sections to know which emulator to use and subsequently which romset is required for that emulator.
+The libretro core ecosystem includes a variety of arcade emulators, each with specific strengths and each requiring its own distinct version of arcade "romsets" which the emulator supports. Each emulator is optimized for different hardware and different games. This guide is intended to help you decide which emulator to use and find out what romset version is required for that emulator.
 
 ## Step 1: Choose an arcade emulator to match your system
 
