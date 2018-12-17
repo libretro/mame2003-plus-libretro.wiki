@@ -12,7 +12,7 @@ Multiple arcade emulators and each emulator requires a specific romset to work.
 
 Each emulator is optimized for different hardware and different games so read the following sections to know which emulator to use and subsequently which romset is required for that emulator.
 
-## Step 1: Choose your arcade emulator(s)
+## Step 1: Choose your arcade emulator
 
 RetroPie's arcade emulators come in two main flavors: [MAME](MAME) and [FinalBurn Alpha](FinalBurn-Alpha).
 
@@ -21,17 +21,11 @@ RetroPie's arcade emulators come in two main flavors: [MAME](MAME) and [FinalBur
 RetroPie includes multiple versions of both MAME and FinalBurn Alpha. Older versions require less processing power, but newer versions support more games.
 
 ## Step 2: Select the right ROM set
+**For best results, start with a full ROM collection with a version that matches the emulator you're using.**
 
-In general, you will only get good results with a full set of ROMs. Incomplete ROM sets (i.e. smaller collections of individual ROMs) are unlikely to work well. This is because certain roms (known as child roms) are dependent on files in other ROMs (known as parent ROMs) for example Pacman is actually an american clone (child) of the original japanese game Puckman (Parent) . Without both files, most games will immediately exit.
+In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for. Also, some "Split" format arcade romsets are dependent on files in other romset zip files; for example Pac-Man is actually an american clone (the "Child" romset) of the original Japanese game Puck Man (the "Parent" romset). If you are using a Split formatted `pacman.zip` romset and don't also have `puckman.zip`, then Pac-Man will not work.
 
-There are a number of different rom set versions. Different versions contain different games (although there's plenty of overlap). This table tells you which rom set version you need for each emulator, and which games are in each set:
-
-
-To sum up, for best results:
-
-* use a full ROM collection;
-* use the ROM collection version that matches [the emulator you're using](#step-1-choose-your-arcade-emulators).
-
-Unlike some other system, arcade games should be zipped, if you extract them, they won't work.
+### Keep arcade romsets zipped
+Unlike some other systems, arcade romsets should remained zipped when used. If you extract arcade romsets, they won't work.
 
 [Validating, Rebuilding, and Filtering ROM Collections](Validating,-Rebuilding,-and-Filtering-ROM-Collections)
