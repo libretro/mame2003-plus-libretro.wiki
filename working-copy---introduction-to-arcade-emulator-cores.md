@@ -22,28 +22,28 @@ As the years have passed, emulators have become able to recreate arcade games wi
 #### Ulta-low power devices
 For purposes of this guide, ultra-low power devices are those such as the Raspberry Pi 0 as well as older smartphones and tablets.
 
-| :---: | Recommended MAME Emulator | Recommended FB Alpha Emulator |
+|  | Recommended MAME Emulator | Recommended FB Alpha Emulator |
 | :---: | :---: | :---: |
 | Primary recommendation | mame2000 | fbalpha2012 |
 | Secondary recommendation* | mame2003-plus | fbalpha |
 
-* Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation.
+_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
 
 #### Low power devices
 Low power devices include single board computers like the Raspberry Pi2 and Raspberry Pi3; consoles like the original XBox, the PlayStation 3, Wii, WiiU, and Switch; modern smartphones and tablets; and desktop and laptop computers with processors from the Pentium 4/Athlon XP generation to the Sandy Bridge/K10 generation.
 
-| :---: | Recommended MAME Emulator | Recommended FB Alpha Emulator |
+| | Recommended MAME Emulator | Recommended FB Alpha Emulator |
 | :---: | :---: | :---: |
 | Primary recommendation | mame2003-plus | fbalpha |
 | Secondary recommendation* | mame2010, mame2016 | N/A |
 
-* Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation.
+_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
 
 #### Full power devices
 Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
 
 ### Frontend integration
-
+The arcade cores available 
 
 
 ## Step 2: Use the correct version romsets for that emulator
