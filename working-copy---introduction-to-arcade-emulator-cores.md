@@ -13,8 +13,12 @@ The libretro core ecosystem includes a variety of arcade emulators, each with sp
 There are two families of multi-system arcade emulator available as libretro cores: Final Burn Alpha (FBA) and MAME. These emulators are available in multiple versions to allow users to best match a core to their system.
 
 **There are two principle criteria which affect arcade emulator core choice:**
-  * Processor performance requirements versus supported game library
   * Frontend integration
+  * Processor performance requirements versus supported game library
+
+### Frontend integration
+The arcade cores available 
+
 
 ### Processor performance requirements versus supported game library
 As the years have passed, emulators have become able to recreate arcade games with more and more accuracy to the original system. Arcade emulators have also added support for emulating more games over time. Particularly with MAME cores, increasing emulation accuracy requires increasing amounts of processing power, meaning that cores based on more recent emulators require greater processor power than cores based on older versions.
@@ -45,10 +49,6 @@ _Note: Secondary recommendations do not run at full speed on all systems in this
 
 #### Full power devices
 Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
-
-### Frontend integration
-The arcade cores available 
-
 
 ## Step 2: Use the correct version romsets for that emulator
 **For best results, start with a full ROM collection with a version that matches the emulator you're using.**
