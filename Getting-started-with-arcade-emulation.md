@@ -66,7 +66,7 @@ In general, you will only get good results with a full collection of arcade roms
 | MAME 2010 | MAME 0.139 |
 | MAME 2014 | MAME 0.159 |
 | MAME 2016 | MAME 0.174 |
-| MAME | MAME (latest version) |
+| MAME (latest version) | MAME (latest version) |
 
 ### Keep arcade romsets zipped
 Unlike some other systems, arcade romsets should remained zipped when used. If you extract arcade romsets, they won't work.
