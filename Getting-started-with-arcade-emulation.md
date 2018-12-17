@@ -30,7 +30,7 @@ For purposes of this guide, ultra-low power devices are those such as the Raspbe
 | **Primary recommendation** | mame2000 | fbalpha2012 |
 | **Secondary recommendation** | mame2003-plus | fbalpha |
 
-_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
+_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are not available via the primary recommendation._
 
 #### Low power devices
 For purposes of this guide, low power devices include:
@@ -44,7 +44,7 @@ For purposes of this guide, low power devices include:
 | **Primary recommendation** | mame2003-plus | fbalpha |
 | **Secondary recommendation** | mame2010, mame2016 | N/A |
 
-_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are available via the primary recommendation._
+_Note: Secondary recommendations do not run at full speed on all systems in this category, but may allow the user to play games which are not available via the primary recommendation._
 
 #### Full power devices
 Users with modern desktop and laptop processors, and other full power systems, have the greatest flexibility in terms of which arcade emulator cores to use.
