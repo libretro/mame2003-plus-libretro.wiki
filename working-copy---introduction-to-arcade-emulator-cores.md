@@ -23,7 +23,9 @@ RetroPie includes multiple versions of both MAME and FinalBurn Alpha. Older vers
 ## Step 2: Select the right ROM set
 **For best results, start with a full ROM collection with a version that matches the emulator you're using.**
 
-In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for. Also, some "Split" format arcade romsets are dependent on files in other romset zip files; for example Pac-Man is actually an american clone (the "Child" romset) of the original Japanese game Puck Man (the "Parent" romset). If you are using a Split formatted `pacman.zip` romset and don't also have `puckman.zip`, then Pac-Man will not work.
+In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for.
+
+Also, some "Split" format arcade romsets are dependent on files in other romset zip files; for example Pac-Man is actually an american clone (the "Child" romset) of the original Japanese game Puck Man (the "Parent" romset). If you are using a Split formatted `pacman.zip` romset and don't also have `puckman.zip`, then Pac-Man will not work.
 
 ### Keep arcade romsets zipped
 Unlike some other systems, arcade romsets should remained zipped when used. If you extract arcade romsets, they won't work.
