@@ -1,10 +1,10 @@
 # Getting started with arcade emulation
 
-**Arcade emulation requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation.**
+Arcade emulation requires a different planning approach than console emulation. Arcade emulator terminology can also differ from the terms used in other kinds of emulation.
 
-Process:
-  1. Pick an arcade emulator to match your system
-  2. Find (or build) a matching collection of game romset files
+**Process**:
+  1. Choose an arcade emulator to match your system
+  2. Use the correct version romsets for that emulator
 
 ## Overview
 
@@ -12,7 +12,7 @@ Multiple arcade emulators and each emulator requires a specific romset to work.
 
 Each emulator is optimized for different hardware and different games so read the following sections to know which emulator to use and subsequently which romset is required for that emulator.
 
-## Step 1: Choose your arcade emulator
+## Step 1: Choose an arcade emulator to match your system
 
 RetroPie's arcade emulators come in two main flavors: [MAME](MAME) and [FinalBurn Alpha](FinalBurn-Alpha).
 
@@ -20,7 +20,7 @@ RetroPie's arcade emulators come in two main flavors: [MAME](MAME) and [FinalBur
 
 RetroPie includes multiple versions of both MAME and FinalBurn Alpha. Older versions require less processing power, but newer versions support more games.
 
-## Step 2: Select the right ROM set
+## Step 2: Use the correct version romsets for that emulator
 **For best results, start with a full ROM collection with a version that matches the emulator you're using.**
 
 In general, you will only get good results with a full collection of arcade romsets. Downloading individual arcade romset zip files is unlikely to work well because individual romsets are often not tagged with what MAME version they are built for.
