@@ -1,4 +1,4 @@
-# Purpose and criteria for bootstraps
+## Purpose and criteria for bootstraps
 The purpose of the NVRAM bootstrap functionality is to create a good user experience the first time a game is booted. When the behavior of a game on its first boot is impossible for a new user to tell from a crash, then a bootstrap is in order.
 
 More specifically, the conditions for adding a bootstrap are:
