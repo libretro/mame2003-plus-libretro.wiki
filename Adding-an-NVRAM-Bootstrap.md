@@ -16,7 +16,8 @@ The exact process is game-specific.
 ```bash
 git clone http://github.com/libretro/mame2003-plus-libretro
 cd mame2003-plus-libretro
-gcc -o bin2c tools/bin2c/bin2c.c
+cd tools/bin2c
+make
 ./bin2c -o rungunu_bootstrap.c rungunu.nv
 ```
 
