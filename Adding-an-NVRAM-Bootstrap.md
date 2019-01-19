@@ -2,7 +2,7 @@
 The purpose of the NVRAM bootstrap functionality is to create a good user experience the first time a game is booted. When the behavior of a game on its first boot is impossible for a new user to tell from a crash, then a bootstrap is in order.
 
 More specifically, the conditions for adding a bootstrap are:
-* It is not clear what the user needs to do to get into the game **and/or**
+* It is not clear what the user needs to do to get into the game **or**
 * It is not reasonably possible for the user to get into the game using a SNES controller or arcade control panel
 
 ## Example commit
