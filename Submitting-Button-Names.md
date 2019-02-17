@@ -36,7 +36,7 @@ Custom button names are added by creating a `ControlInfo` struct and a button la
 
 ## Generic and custom joystick labels
 
-There are two generic joystick labeling functions available for control panels with joysticks that have no game-specific labels. `joy2way_labels` returns only generic "Left" and "Right" strings. `joy4way_labels` returns only generic "Left", "Right", "Up", and "Down" strings for 4-way and 8-way joysticks
+There are two generic joystick labeling functions available for control panels with joysticks that have no game-specific labels. `joy2way_labels` returns only generic `Left` and `Right` strings. `joy4way_labels` returns only generic `Left`, `Right`, `Up`, and `Down` strings for 4-way and 8-way joysticks
 
 An example of game-specific 8-way joystick labels is Street Fighter 2, which uses `Crouch` instead of `Down` and `Jump` instead of `Up`. Street Fighter 2 is therefore is not suitable for the generic function.
 
