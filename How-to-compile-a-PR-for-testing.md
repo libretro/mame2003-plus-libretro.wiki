@@ -8,6 +8,12 @@ cd mame2003-plus-libretro
 make
 ```
 
+**Note:** If you are using the standard libretro/RetroArch msys2 environment, you will first need to install `patch` with this command:
+
+```shell
+pacman -S patch
+```
+
 ## RetroPie
 ```shell
 cd ~/RetroPie-Setup/
