@@ -40,13 +40,13 @@ If you really want to save space and use a single file to be mixed into both cha
 Best quality and performance: 16BIT Mono WAV files with both the -01 and -02 for a full stereo effect (the stereo mix)
 Best quality and lowest space requirement: 16BIT wav, will want to use the 16bit FLAC's. (the stereo mix but in flac format)
 
-Samples can either be in a folder with the same name as the game rom or zipped into a zip file with the same name as the rom. For example, for a filename for the game rom of moonwlkb.zip, the samples files can either be in the following location:
+Samples can either be in a folder with the same name as the game rom or zipped into a zip file with the same name as the rom. For example, for a filename for the game rom of moonwalk.zip, the samples files can either be in the following location:
 
-#### In a folder: `libretro-system/mame2003-plus/samples/moonwlkb/`
+#### In a folder: `libretro-system/mame2003-plus/samples/moonwalk/`
 
 or
 
-#### Contained in a zip file: `libretro-system/mame2003/samples/moonwlkb.zip`
+#### Contained in a zip file: `libretro-system/mame2003/samples/moonwalk.zip`
 
 Regarding the volume of the samples, I have had to INCREASE substantially the volume level of each sample file. If you find your samples are not loud enough, then go back and edit them to increase the volume in the files.
 
