@@ -1,1 +1,0 @@
-This guide is now located here: https://docs.libretro.com/development/cores/core-specific/mame-2003-plus/
